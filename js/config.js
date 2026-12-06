@@ -42,3 +42,11 @@ export const CHANNEL_TYPES = {
     news: 'قنوات إخبارية',
     field: 'رصد ميداني',
 };
+
+// منصات التواصل الداعمة كمصادر
+export const SOCIAL_PLATFORMS = {
+    telegram: { label: 'تيليجرام', sourceType: 'telegram' },
+    youtube: { label: 'يوتيوب', sourceType: 'verified' },
+    twitter: { label: 'تويتر / X', sourceType: 'verified' },
+    facebook: { label: 'فيسبوك', sourceType: 'verified' },
+};

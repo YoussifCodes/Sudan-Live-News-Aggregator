@@ -52,10 +52,10 @@
                         'page-margin': '16px',
                     },
                     fontFamily: {
-                        'headline': ['"IBM Plex Sans Arabic"', 'sans-serif'],
-                        'title': ['"IBM Plex Sans Arabic"', 'sans-serif'],
-                        'body': ['"IBM Plex Sans Arabic"', 'sans-serif'],
-                        'label': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+                        'headline': ['var(--font-family-base)'],
+                        'title': ['var(--font-family-base)'],
+                        'body': ['var(--font-family-base)'],
+                        'label': ['var(--font-family-base)'],
                     },
                     fontSize: {
                         'headline-lg': ['20px', {lineHeight: '28px', letterSpacing: '0px', fontWeight: '700'}],
@@ -83,7 +83,7 @@
         };
         if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     </script>
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap"
         rel="stylesheet">
     <link
         href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
@@ -184,6 +184,7 @@
                     <span
                         class="material-symbols-outlined text-text-tertiary text-title-sm absolute left-md pointer-events-none"
                         aria-hidden="true">lock</span>
+                    <button type="submit" class="hidden" tabindex="-1" aria-hidden="true">بحث</button>
                 </form>
             </div>
 
@@ -263,6 +264,13 @@
                         class="font-label text-label-sm text-text-secondary hover:text-primary hover:underline">
                         <span data-design-text-token="label-sm">عن المنصة وحقوق النشر</span>
                     </a>
+                    <a href="https://github.com/YoussifCodes" target="_blank" rel="noopener noreferrer"
+                        class="font-label text-label-sm text-text-secondary hover:text-primary hover:underline inline-flex items-center gap-xs">
+                        <span data-design-text-token="label-sm">GitHub</span>
+                        <span class="material-symbols-outlined text-label-sm" aria-hidden="true">open_in_new</span>
+                    </a>
+                    <span class="font-label text-label-sm text-text-tertiary">© ٢٠٢٦ YoussifCodes — جميع الحقوق
+                        محفوظة</span>
                 </nav>
 
                 <div

@@ -1,0 +1,35 @@
+{
+  "generatedAt": 1796551640184,
+  "trends": [
+    {
+      "rank": 1,
+      "query": "face",
+      "count": 4,
+      "platform": "Sudan Live"
+    },
+    {
+      "rank": 2,
+      "query": "اليوم",
+      "count": 3,
+      "platform": "Sudan Live"
+    },
+    {
+      "rank": 3,
+      "query": "people",
+      "count": 3,
+      "platform": "Sudan Live"
+    },
+    {
+      "rank": 4,
+      "query": "war",
+      "count": 3,
+      "platform": "Sudan Live"
+    },
+    {
+      "rank": 5,
+      "query": "وزير",
+      "count": 2,
+      "platform": "Sudan Live"
+    }
+  ]
+}

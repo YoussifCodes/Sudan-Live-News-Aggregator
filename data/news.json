@@ -1,6 +1,6 @@
 {
-  "generatedAt": 1796548861885,
-  "feedsOk": 5,
+  "generatedAt": 1796551640180,
+  "feedsOk": 4,
   "feedsTotal": 5,
   "items": [
     {
@@ -95,7 +95,7 @@
       "publishedAt": 1796297880000,
       "source": "دبنجا",
       "sourceType": "verified",
-      "category": "politics",
+      "category": "humanitarian",
       "mergedCount": 1,
       "channelType": "news"
     },
@@ -119,7 +119,7 @@
       "publishedAt": 1796228160000,
       "source": "دبنجا",
       "sourceType": "verified",
-      "category": "politics",
+      "category": "economy",
       "mergedCount": 1,
       "channelType": "news"
     },

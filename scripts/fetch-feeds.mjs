@@ -21,7 +21,17 @@ const FEEDS = [
     { name: 'الجزيرة', url: 'https://www.aljazeera.com/xml/rss/all.xml', sourceType: 'verified' },
     // أضف هنا خلاصات سودانية أخرى أو قنوات تيليجرام:
     // { name: 'سودان تربيون', url: 'https://example.com/feed', sourceType: 'verified' },
-    // { name: 'قناة أخبار الخرطوم', url: 'https://t.me/s/channelname', sourceType: 'telegram' },
+];
+
+/* ---------- قنوات تيليجرام العامة (عبر t.me/s العامة — بدون API) ---------- */
+const TELEGRAM_CHANNELS = [
+    // { name: 'اسم القناة', handle: 'channelname', channelType: 'news' | 'field' },
+    // مثال: { name: 'قناة أخبار الخرطوم', handle: 'sudannews', channelType: 'field' },
+];
+
+/* ---------- قنوات يوتيوب (RSS رسمي — يحتاج channel_id) ---------- */
+const YOUTUBE_CHANNELS = [
+    // { name: 'اسم القناة', channelId: 'UCxxxxxxx', sourceType: 'verified' },
 ];
 
 const PER_FEED_LIMIT = 15;
@@ -32,11 +42,11 @@ const SUDAN_RE = /sudan|سودان|خرطوم|دارفور|كردفان|الجز
 
 /* ---------- تصنيف تلقائي بالكلمات المفتاحية ---------- */
 const CATEGORY_KEYWORDS = {
-    politics: ['سياس', 'حرب', 'حكوم', 'انتخاب', 'رئيس', 'وزير', 'قمة', 'مفاوض', 'أمن', 'جيش', 'قوات'],
-    humanitarian: ['إنسان', 'لاجئ', 'مساعد', 'غذاء', 'نزوح', 'أزمة', 'إغاث', 'صحة', 'مستشفى', 'وباء', 'مياه'],
-    economy: ['اقتصاد', 'جنيه', 'أسواق', 'نفط', 'تجارة', 'بنك', 'عملة', 'تضخم', 'فائض', 'عجز'],
-    sports: ['كرة', 'منتخب', 'رياض', 'مباراة', 'دوري', 'بطولة', 'أهداف', 'لاعب'],
-    tech: ['تقنية', 'إنترنت', 'اتصالات', 'رقمي', 'تطبيق', 'ذكاء اصطناعي', 'هاتف', 'شبكة'],
+    politics: ['سياس', 'حرب', 'حكوم', 'انتخاب', 'رئيس', 'وزير', 'قمة', 'مفاوض', 'أمن', 'جيش', 'قوات', 'conflict', 'government', 'military', 'ceasefire', 'war', 'president', 'minister'],
+    humanitarian: ['إنسان', 'لاجئ', 'مساعد', 'غذاء', 'نزوح', 'أزمة', 'إغاث', 'صحة', 'مستشفى', 'وباء', 'مياه', 'humanitarian', 'refugee', 'aid', 'famine', 'health', 'disease', 'malaria', 'dengue'],
+    economy: ['اقتصاد', 'جنيه', 'أسواق', 'نفط', 'تجارة', 'بنك', 'عملة', 'تضخم', 'فائض', 'عجز', 'economy', 'oil', 'currency', 'market', 'price', 'export', 'trade'],
+    sports: ['كرة', 'منتخب', 'رياض', 'مباراة', 'دوري', 'بطولة', 'أهداف', 'لاعب', 'football', 'match', 'sport', 'cup'],
+    tech: ['تقنية', 'إنترنت', 'اتصالات', 'رقمي', 'تطبيق', 'ذكاء اصطناعي', 'هاتف', 'شبكة', 'internet', 'telecom', 'digital'],
 };
 
 function categorize(text) {
@@ -100,6 +110,62 @@ function parseRSS(xml) {
     return items;
 }
 
+/* ---------- جلب تيليجرام (t.me/s/ — صفحة عامة قابلة للسحب) ---------- */
+async function fetchTelegramPosts(channel) {
+    const res = await fetch(`https://t.me/s/${channel.handle}`, {
+        headers: { 'User-Agent': 'Mozilla/5.0 (compatible; SudanLiveNewsBot/1.0)' },
+        signal: AbortSignal.timeout(15000),
+    });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const html = await res.text();
+
+    const posts = [];
+    // كل منشور: نص + وقت نسبي/مطلق
+    const blocks = html.match(/<div class="tgme_widget_message_text[^"]*"[^>]*>[\s\S]*?<\/div>/g) || [];
+    const times = [...html.matchAll(/<time datetime="([^"]+)"/g)].map((m) => m[1]);
+    for (let i = 0; i < Math.min(blocks.length, PER_FEED_LIMIT); i++) {
+        const text = stripHtml(blocks[i]);
+        if (!text || text.length < 15) continue;
+        posts.push({
+            title: text.slice(0, 140),
+            summary: text.slice(0, 400),
+            url: `https://t.me/${channel.handle}`,
+            publishedAt: times[i] ? new Date(times[i]).getTime() || Date.now() : Date.now(),
+        });
+    }
+    return posts;
+}
+
+/* ---------- جلب يوتيوب (RSS Atom رسمي) ---------- */
+function youtubeFeedUrl(channelId) {
+    return `https://www.youtube.com/feeds/videos.xml?channel_id=${channelId}`;
+}
+
+/* ---------- اشتقاق الترندات من تكرار الكلمات ---------- */
+const STOPWORDS = new Set(('في من على إلى عن أن إن كان كانت هو هي هذا هذه ذلك تلك مع أو لكن قد لقد وقد تم يتم بعد قبل كل بعض أي عند لدى حيث منذ الذي التي الذين بما أن the a an and or of to in on for with at by from as is are was were be been has have had will would can could not no but it its this that these those they their them he she we you i'.split(' ')));
+
+function extractTrends(items, limit = 5) {
+    const freq = new Map();
+    const docFreq = new Map(); // تكرار في عدد الأخبار — لكشف الكلمات النمطية boilerplate
+    for (const it of items) {
+        const text = `${it.title} ${it.summary}`.toLowerCase();
+        const words = text.match(/[\u0600-\u06FFa-zA-Z]{3,}/g) || [];
+        const seen = new Set();
+        for (const w of words) {
+            if (STOPWORDS.has(w) || seen.has(w)) continue;
+            seen.add(w);
+            freq.set(w, (freq.get(w) || 0) + 1);
+            docFreq.set(w, (docFreq.get(w) || 0) + 1);
+        }
+    }
+    const boilerplate = items.length * 0.6; // كلمة في >60% من الأخبار = نمطية لا ترند
+    return [...freq.entries()]
+        .filter(([w]) => docFreq.get(w) <= boilerplate)
+        .sort((a, b) => b[1] - a[1])
+        .slice(0, limit)
+        .map(([query, count], i) => ({ rank: i + 1, query, count, platform: 'Sudan Live' }));
+}
+
 /* ---------- الجمع ---------- */
 async function main() {
     const all = [];
@@ -132,17 +198,65 @@ async function main() {
         }
     }
 
+    /* قنوات تيليجرام */
+    for (const ch of TELEGRAM_CHANNELS) {
+        try {
+            const posts = await fetchTelegramPosts(ch);
+            posts.slice(0, PER_FEED_LIMIT).forEach((p, i) => all.push({
+                id: `tg-${ch.handle}-${i}-${p.publishedAt}`,
+                ...p,
+                source: ch.name,
+                sourceType: 'telegram',
+                category: categorize(`${p.title} ${p.summary}`),
+                mergedCount: 1,
+                channelType: ch.channelType || 'news',
+            }));
+            okFeeds++;
+            console.log(`✓ تيليجرام/${ch.handle}: ${posts.length} posts`);
+        } catch (err) {
+            console.log(`✗ تيليجرام/${ch.handle}: ${err.message}`);
+        }
+    }
+
+    /* قنوات يوتيوب */
+    for (const ch of YOUTUBE_CHANNELS) {
+        try {
+            const res = await fetch(youtubeFeedUrl(ch.channelId), {
+                headers: { 'User-Agent': 'SudanLiveNewsBot/1.0' },
+                signal: AbortSignal.timeout(15000),
+            });
+            if (!res.ok) throw new Error(`HTTP ${res.status}`);
+            const items = parseRSS(await res.text()).slice(0, PER_FEED_LIMIT);
+            items.forEach((it, i) => all.push({
+                id: `yt-${ch.channelId}-${i}-${it.publishedAt}`,
+                ...it,
+                source: ch.name,
+                sourceType: ch.sourceType || 'verified',
+                category: categorize(`${it.title} ${it.summary}`),
+                mergedCount: 1,
+                channelType: 'news',
+            }));
+            okFeeds++;
+            console.log(`✓ يوتيوب/${ch.name}: ${items.length} items`);
+        } catch (err) {
+            console.log(`✗ يوتيوب/${ch.name}: ${err.message}`);
+        }
+    }
+
     all.sort((a, b) => b.publishedAt - a.publishedAt);
+    const items = all.slice(0, TOTAL_LIMIT);
     const payload = {
         generatedAt: Date.now(),
         feedsOk: okFeeds,
         feedsTotal: FEEDS.length,
-        items: all.slice(0, TOTAL_LIMIT),
+        items,
     };
+    const trends = extractTrends(items);
 
     await mkdir(OUT_DIR, { recursive: true });
     await writeFile(OUT_FILE, JSON.stringify(payload, null, 2), 'utf8');
-    console.log(`Wrote ${payload.items.length} items → data/news.json`);
+    await writeFile(join(OUT_DIR, 'trends.json'), JSON.stringify({ generatedAt: Date.now(), trends }, null, 2), 'utf8');
+    console.log(`Wrote ${items.length} items → data/news.json + ${trends.length} trends → data/trends.json`);
 }
 
 main().catch((e) => { console.error(e); process.exit(1); });

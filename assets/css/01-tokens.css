@@ -53,8 +53,9 @@
     --space-section: 24px;
     --space-page-margin: 16px;
 
-    /* أحجام الخطوط */
-    --font-family-base: "IBM Plex Sans Arabic", sans-serif;
+    /* الخط الأساسي — Almarai (بديل Al Jazeera New المجاني) */
+    --font-family-sans: "Almarai", "Al Jazeera New";
+    --font-family-base: var(--font-family-sans), "Al Jazeera New Fallback", "Al Jazeera New Fallback Android", "IBM Plex Sans Arabic", sans-serif;
     --font-headline-lg: 20px;
     --font-headline-lg-lh: 28px;
     --font-headline-md: 17px;
