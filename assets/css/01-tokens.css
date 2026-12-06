@@ -1,0 +1,146 @@
+/* ==========================================================================
+   01-tokens.css — Design Tokens
+   متغيرات الألوان والأحجام والمسافات للمنصة
+   الوضع النهاري: :root | الوضع الليلي: [data-theme="dark"] أو .dark
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   الوضع النهاري (Light)
+   -------------------------------------------------------------------------- */
+:root {
+    /* الألوان الأساسية */
+    --color-primary: #1E3A8A;
+    --color-on-primary: #FFFFFF;
+    --color-primary-container: #EFF0FF;
+    --color-on-primary-container: #00164E;
+
+    /* الأسطح والنصوص */
+    --color-surface: #F8FAFC;
+    --color-on-surface: #0F172A;
+    --color-surface-card: #FFFFFF;
+    --color-on-surface-card: #0F172A;
+    --color-surface-muted: #F1F5F9;
+    --color-on-surface-muted: #475569;
+    --color-border-subtle: #E2E8F0;
+    --color-text-secondary: #475569;
+    --color-text-tertiary: #64748B;
+
+    /* مؤشر التحديث الحي */
+    --color-live-indicator: #10B981;
+    --color-live-surface: #F4FFF6;
+    --color-on-live-surface: #005236;
+
+    /* التحذيرات (تيليجرام / أوفلاين) */
+    --color-warning-surface: #FFEDE3;
+    --color-on-warning-surface: #6E3900;
+    --color-warning-border: #FFB77D;
+    --color-offline-surface: #FEF3C7;
+    --color-on-offline-surface: #92400E;
+
+    /*  الحدود */
+    --radius-sm: 4px;
+    --radius-default: 8px;
+    --radius-md: 10px;
+    --radius-lg: 12px;
+    --radius-full: 9999px;
+
+    /* المسافات */
+    --space-xs: 4px;
+    --space-sm: 8px;
+    --space-md: 12px;
+    --space-lg: 16px;
+    --space-xl: 24px;
+    --space-section: 24px;
+    --space-page-margin: 16px;
+
+    /* أحجام الخطوط */
+    --font-family-base: "IBM Plex Sans Arabic", sans-serif;
+    --font-headline-lg: 20px;
+    --font-headline-lg-lh: 28px;
+    --font-headline-md: 17px;
+    --font-headline-md-lh: 26px;
+    --font-title-sm: 14px;
+    --font-title-sm-lh: 20px;
+    --font-body-md: 14px;
+    --font-body-md-lh: 22px;
+    --font-label-md: 13px;
+    --font-label-md-lh: 18px;
+    --font-label-sm: 12px;
+    --font-label-sm-lh: 16px;
+    --font-label-xs: 11px;
+    --font-label-xs-lh: 14px;
+
+    /* الانتقالات */
+    --duration-state-change: 120ms;
+    --duration-surface-enter: 180ms;
+    --easing-state-change: ease-out;
+    --easing-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+
+    color-scheme: light;
+}
+
+/* --------------------------------------------------------------------------
+   الوضع الليلي (Dark)
+   يتفعّل بإضافة data-theme="dark" أو class="dark" على <html>
+   -------------------------------------------------------------------------- */
+[data-theme="dark"],
+.dark {
+    /* الألوان الأساسية */
+    --color-primary: #4C6FBF;
+    --color-on-primary: #FFFFFF;
+    --color-primary-container: #1B2A4A;
+    --color-on-primary-container: #D6E3FF;
+
+    /* الأسطح والنصوص */
+    --color-surface: #0F172A;
+    --color-on-surface: #E2E8F0;
+    --color-surface-card: #1E293B;
+    --color-on-surface-card: #E2E8F0;
+    --color-surface-muted: #273449;
+    --color-on-surface-muted: #CBD5E1;
+    --color-border-subtle: #334155;
+    --color-text-secondary: #CBD5E1;
+    --color-text-tertiary: #94A3B8;
+
+    /* مؤشر التحديث الحي */
+    --color-live-indicator: #34D399;
+    --color-live-surface: #052E22;
+    --color-on-live-surface: #A7F3D0;
+
+    /* التحذيرات (تيليجرام / أوفلاين) */
+    --color-warning-surface: #3B2410;
+    --color-on-warning-surface: #FED7AA;
+    --color-warning-border: #B45309;
+    --color-offline-surface: #3B2F10;
+    --color-on-offline-surface: #FDE68A;
+
+    color-scheme: dark;
+}
+
+/* التبديل التلقائي حسب تفضيل النظام (اختياري — يُستخدم فقط إذا لم يُضبط data-theme يدوياً) */
+@media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]):not(.light) {
+        --color-primary: #4C6FBF;
+        --color-on-primary: #FFFFFF;
+        --color-primary-container: #1B2A4A;
+        --color-on-primary-container: #D6E3FF;
+        --color-surface: #0F172A;
+        --color-on-surface: #E2E8F0;
+        --color-surface-card: #1E293B;
+        --color-on-surface-card: #E2E8F0;
+        --color-surface-muted: #273449;
+        --color-on-surface-muted: #CBD5E1;
+        --color-border-subtle: #334155;
+        --color-text-secondary: #CBD5E1;
+        --color-text-tertiary: #94A3B8;
+        --color-live-indicator: #34D399;
+        --color-live-surface: #052E22;
+        --color-on-live-surface: #A7F3D0;
+        --color-warning-surface: #3B2410;
+        --color-on-warning-surface: #FED7AA;
+        --color-warning-border: #B45309;
+        --color-offline-surface: #3B2F10;
+        --color-on-offline-surface: #FDE68A;
+        color-scheme: dark;
+    }
+}

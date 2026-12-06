@@ -13,25 +13,25 @@
             theme: {
                 extend: {
                     colors: {
-                        'primary': '#1E3A8A',
-                        'on-primary': '#FFFFFF',
-                        'primary-container': '#EFF0FF',
-                        'on-primary-container': '#00164E',
-                        'surface': '#F8FAFC',
-                        'on-surface': '#0F172A',
-                        'surface-card': '#FFFFFF',
-                        'on-surface-card': '#0F172A',
-                        'surface-muted': '#F1F5F9',
-                        'on-surface-muted': '#475569',
-                        'border-subtle': '#E2E8F0',
-                        'text-secondary': '#475569',
-                        'text-tertiary': '#64748B',
-                        'live-indicator': '#10B981',
-                        'live-surface': '#F4FFF6',
-                        'on-live-surface': '#005236',
-                        'warning-surface': '#FFEDE3',
-                        'on-warning-surface': '#6E3900',
-                        'warning-border': '#FFB77D',
+                        'primary': 'var(--color-primary)',
+                        'on-primary': 'var(--color-on-primary)',
+                        'primary-container': 'var(--color-primary-container)',
+                        'on-primary-container': 'var(--color-on-primary-container)',
+                        'surface': 'var(--color-surface)',
+                        'on-surface': 'var(--color-on-surface)',
+                        'surface-card': 'var(--color-surface-card)',
+                        'on-surface-card': 'var(--color-on-surface-card)',
+                        'surface-muted': 'var(--color-surface-muted)',
+                        'on-surface-muted': 'var(--color-on-surface-muted)',
+                        'border-subtle': 'var(--color-border-subtle)',
+                        'text-secondary': 'var(--color-text-secondary)',
+                        'text-tertiary': 'var(--color-text-tertiary)',
+                        'live-indicator': 'var(--color-live-indicator)',
+                        'live-surface': 'var(--color-live-surface)',
+                        'on-live-surface': 'var(--color-on-live-surface)',
+                        'warning-surface': 'var(--color-warning-surface)',
+                        'on-warning-surface': 'var(--color-on-warning-surface)',
+                        'warning-border': 'var(--color-warning-border)',
                     },
                     borderRadius: {
                         'sm': '4px',
@@ -102,6 +102,15 @@
             vertical-align: middle;
         }
     </style>
+    <link rel="stylesheet" href="assets/css/01-tokens.css">
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem('slna-theme');
+                if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
+            } catch (e) { }
+        })();
+    </script>
 </head>
 
 <body class="bg-surface text-on-surface font-body antialiased">
@@ -118,6 +127,12 @@
                     class="font-headline text-headline-md text-on-surface text-balance">
                     عن المنصة وسياسة النشر
                 </h1>
+                <button type="button" data-theme-toggle aria-label="تبديل الوضع الليلي أو النهاري"
+                    title="تبديل المظهر"
+                    class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface-muted text-on-surface border border-border-subtle hover:border-primary shrink-0 ms-auto">
+                    <span class="material-symbols-outlined text-headline-md" data-theme-toggle-icon
+                        aria-hidden="true">dark_mode</span>
+                </button>
             </div>
         </header>
 
@@ -248,10 +263,20 @@
         <!-- Bottom Minimal Footer (Matching Shell) -->
         <footer class="bg-surface-card border-t border-border-subtle mt-auto">
             <div class="max-w-5xl mx-auto px-lg py-md flex flex-wrap items-center justify-between gap-sm">
-                <a href="index.html"
-                    class="font-label text-label-sm text-text-secondary hover:text-primary hover:underline">
-                    <span data-design-text-token="label-sm">العودة إلى الرئيسية</span>
-                </a>
+                <nav aria-label="روابط الصفحات" class="flex flex-wrap items-center gap-md">
+                    <a href="index.html"
+                        class="font-label text-label-sm text-text-secondary hover:text-primary hover:underline">
+                        <span data-design-text-token="label-sm">الرئيسية</span>
+                    </a>
+                    <a href="source.html"
+                        class="font-label text-label-sm text-text-secondary hover:text-primary hover:underline">
+                        <span data-design-text-token="label-sm">قنوات تيليجرام</span>
+                    </a>
+                    <a href="about.html" aria-current="page"
+                        class="font-label text-label-sm text-primary hover:underline">
+                        <span data-design-text-token="label-sm">عن المنصة وحقوق النشر</span>
+                    </a>
+                </nav>
 
                 <div
                     class="inline-flex items-center gap-xs text-on-live-surface bg-live-surface px-sm py-xs rounded-sm border border-border-subtle">
@@ -263,6 +288,7 @@
         </footer>
 
     </div>
+    <script src="js/theme.js" defer></script>
 
 
 </body>
