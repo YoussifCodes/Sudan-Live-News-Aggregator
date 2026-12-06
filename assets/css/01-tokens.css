@@ -14,16 +14,16 @@
     --color-primary-container: #EFF0FF;
     --color-on-primary-container: #00164E;
 
-    /* الأسطح والنصوص */
-    --color-surface: #F8FAFC;
-    --color-on-surface: #0F172A;
+    /* الأسطح والنصوص — أبيض مريح عالمياً (نمط Twitter Light) */
+    --color-surface: #FFFFFF;
+    --color-on-surface: #0F1419;
     --color-surface-card: #FFFFFF;
-    --color-on-surface-card: #0F172A;
-    --color-surface-muted: #F1F5F9;
-    --color-on-surface-muted: #475569;
-    --color-border-subtle: #E2E8F0;
-    --color-text-secondary: #475569;
-    --color-text-tertiary: #64748B;
+    --color-on-surface-card: #0F1419;
+    --color-surface-muted: #F7F9F9;
+    --color-on-surface-muted: #536471;
+    --color-border-subtle: #EFF3F4;
+    --color-text-secondary: #536471;
+    --color-text-tertiary: #71767B;
 
     /* مؤشر التحديث الحي */
     --color-live-indicator: #10B981;
@@ -86,34 +86,34 @@
    -------------------------------------------------------------------------- */
 [data-theme="dark"],
 .dark {
-    /* الألوان الأساسية */
-    --color-primary: #4C6FBF;
+    /* الألوان الأساسية — أزرق Twitter */
+    --color-primary: #1D9BF0;
     --color-on-primary: #FFFFFF;
-    --color-primary-container: #1B2A4A;
-    --color-on-primary-container: #D6E3FF;
+    --color-primary-container: #0F2B45;
+    --color-on-primary-container: #BFE0FF;
 
-    /* الأسطح والنصوص */
-    --color-surface: #0F172A;
-    --color-on-surface: #E2E8F0;
-    --color-surface-card: #1E293B;
-    --color-on-surface-card: #E2E8F0;
-    --color-surface-muted: #273449;
-    --color-on-surface-muted: #CBD5E1;
-    --color-border-subtle: #334155;
-    --color-text-secondary: #CBD5E1;
-    --color-text-tertiary: #94A3B8;
+    /* الأسطح والنصوص — أسود خالص (نمط Twitter Dark) */
+    --color-surface: #000000;
+    --color-on-surface: #E7E9EA;
+    --color-surface-card: #000000;
+    --color-on-surface-card: #E7E9EA;
+    --color-surface-muted: #16181C;
+    --color-on-surface-muted: #71767B;
+    --color-border-subtle: #2F3336;
+    --color-text-secondary: #71767B;
+    --color-text-tertiary: #536471;
 
     /* مؤشر التحديث الحي */
-    --color-live-indicator: #34D399;
-    --color-live-surface: #052E22;
-    --color-on-live-surface: #A7F3D0;
+    --color-live-indicator: #00BA7C;
+    --color-live-surface: #00351C;
+    --color-on-live-surface: #8EE8B8;
 
     /* التحذيرات (تيليجرام / أوفلاين) */
-    --color-warning-surface: #3B2410;
-    --color-on-warning-surface: #FED7AA;
-    --color-warning-border: #B45309;
-    --color-offline-surface: #3B2F10;
-    --color-on-offline-surface: #FDE68A;
+    --color-warning-surface: #2A1A0B;
+    --color-on-warning-surface: #FDBF9F;
+    --color-warning-border: #8A5A24;
+    --color-offline-surface: #2A2410;
+    --color-on-offline-surface: #F5D67B;
 
     color-scheme: dark;
 }
@@ -121,27 +121,27 @@
 /* التبديل التلقائي حسب تفضيل النظام (اختياري — يُستخدم فقط إذا لم يُضبط data-theme يدوياً) */
 @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]):not(.light) {
-        --color-primary: #4C6FBF;
+        --color-primary: #1D9BF0;
         --color-on-primary: #FFFFFF;
-        --color-primary-container: #1B2A4A;
-        --color-on-primary-container: #D6E3FF;
-        --color-surface: #0F172A;
-        --color-on-surface: #E2E8F0;
-        --color-surface-card: #1E293B;
-        --color-on-surface-card: #E2E8F0;
-        --color-surface-muted: #273449;
-        --color-on-surface-muted: #CBD5E1;
-        --color-border-subtle: #334155;
-        --color-text-secondary: #CBD5E1;
-        --color-text-tertiary: #94A3B8;
-        --color-live-indicator: #34D399;
-        --color-live-surface: #052E22;
-        --color-on-live-surface: #A7F3D0;
-        --color-warning-surface: #3B2410;
-        --color-on-warning-surface: #FED7AA;
-        --color-warning-border: #B45309;
-        --color-offline-surface: #3B2F10;
-        --color-on-offline-surface: #FDE68A;
+        --color-primary-container: #0F2B45;
+        --color-on-primary-container: #BFE0FF;
+        --color-surface: #000000;
+        --color-on-surface: #E7E9EA;
+        --color-surface-card: #000000;
+        --color-on-surface-card: #E7E9EA;
+        --color-surface-muted: #16181C;
+        --color-on-surface-muted: #71767B;
+        --color-border-subtle: #2F3336;
+        --color-text-secondary: #71767B;
+        --color-text-tertiary: #536471;
+        --color-live-indicator: #00BA7C;
+        --color-live-surface: #00351C;
+        --color-on-live-surface: #8EE8B8;
+        --color-warning-surface: #2A1A0B;
+        --color-on-warning-surface: #FDBF9F;
+        --color-warning-border: #8A5A24;
+        --color-offline-surface: #2A2410;
+        --color-on-offline-surface: #F5D67B;
         color-scheme: dark;
     }
 }

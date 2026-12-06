@@ -1,34 +1,29 @@
 {
-  "generatedAt": 1796551640184,
+  "generatedAt": 1796552055779,
   "trends": [
     {
       "rank": 1,
-      "query": "face",
-      "count": 4,
+      "query": "sudan",
       "platform": "Sudan Live"
     },
     {
       "rank": 2,
-      "query": "اليوم",
-      "count": 3,
+      "query": "war",
       "platform": "Sudan Live"
     },
     {
       "rank": 3,
-      "query": "people",
-      "count": 3,
+      "query": "السودان",
       "platform": "Sudan Live"
     },
     {
       "rank": 4,
-      "query": "war",
-      "count": 3,
+      "query": "living",
       "platform": "Sudan Live"
     },
     {
       "rank": 5,
-      "query": "وزير",
-      "count": 2,
+      "query": "sudanese",
       "platform": "Sudan Live"
     }
   ]

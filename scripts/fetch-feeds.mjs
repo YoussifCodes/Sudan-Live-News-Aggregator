@@ -142,28 +142,45 @@ function youtubeFeedUrl(channelId) {
 }
 
 /* ---------- اشتقاق الترندات من تكرار الكلمات ---------- */
-const STOPWORDS = new Set(('في من على إلى عن أن إن كان كانت هو هي هذا هذه ذلك تلك مع أو لكن قد لقد وقد تم يتم بعد قبل كل بعض أي عند لدى حيث منذ الذي التي الذين بما أن the a an and or of to in on for with at by from as is are was were be been has have had will would can could not no but it its this that these those they their them he she we you i'.split(' ')));
+const STOPWORDS = new Set(('في من على إلى عن أن إن كان كانت هو هي هذا هذه ذلك تلك مع أو لكن قد لقد وقد تم يتم بعد قبل كل بعض أي عند لدى حيث منذ الذي التي الذين بما أن the a an and or of to in on for with at by from as is are was were be been has have had will would can could not no but it its this that these those they their them he she we you i face people first appeared post said says new day year also more most other some such only over under between during after again further then once here there when where why how all any both each few more most own same so than too very'.split(' ')));
 
 function extractTrends(items, limit = 5) {
-    const freq = new Map();
-    const docFreq = new Map(); // تكرار في عدد الأخبار — لكشف الكلمات النمطية boilerplate
+    const freq = new Map();   // عبارات (kلمتان)
+    const freq1 = new Map();  // كلمات مفردة — احتياط
+    const docFreq = new Map();
     for (const it of items) {
-        const text = `${it.title} ${it.summary}`.toLowerCase();
-        const words = text.match(/[\u0600-\u06FFa-zA-Z]{3,}/g) || [];
-        const seen = new Set();
+        const text = `${it.title}`.toLowerCase();
+        const words = (text.match(/[\u0600-\u06FFa-zA-Z]{3,}/g) || []).filter((w) => !STOPWORDS.has(w));
+        const phrases = new Set();
+        for (let i = 0; i < words.length - 1; i++) {
+            phrases.add(`${words[i]} ${words[i + 1]}`);
+        }
+        const seen1 = new Set();
         for (const w of words) {
-            if (STOPWORDS.has(w) || seen.has(w)) continue;
-            seen.add(w);
-            freq.set(w, (freq.get(w) || 0) + 1);
-            docFreq.set(w, (docFreq.get(w) || 0) + 1);
+            if (seen1.has(w)) continue;
+            seen1.add(w);
+            freq1.set(w, (freq1.get(w) || 0) + 1);
+        }
+        for (const p of phrases) {
+            freq.set(p, (freq.get(p) || 0) + 1);
+            docFreq.set(p, (docFreq.get(p) || 0) + 1);
         }
     }
-    const boilerplate = items.length * 0.6; // كلمة في >60% من الأخبار = نمطية لا ترند
-    return [...freq.entries()]
-        .filter(([w]) => docFreq.get(w) <= boilerplate)
+    const boilerplate = items.length * 0.6;
+    const out = [...freq.entries()]
+        .filter(([w, c]) => c >= 2 && docFreq.get(w) <= boilerplate)
         .sort((a, b) => b[1] - a[1])
-        .slice(0, limit)
-        .map(([query, count], i) => ({ rank: i + 1, query, count, platform: 'Sudan Live' }));
+        .map(([query]) => query);
+    // إذا لم تكفِ العبارات — أضف أهم الكلمات المفردة
+    if (out.length < limit) {
+        const used = new Set(out);
+        const singles = [...freq1.entries()]
+            .filter(([w, c]) => c >= 2 && !used.has(w))
+            .sort((a, b) => b[1] - a[1])
+            .map(([w]) => w);
+        out.push(...singles);
+    }
+    return out.slice(0, limit).map((query, i) => ({ rank: i + 1, query, platform: 'Sudan Live' }));
 }
 
 /* ---------- الجمع ---------- */

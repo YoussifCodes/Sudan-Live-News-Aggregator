@@ -123,7 +123,7 @@ async function fetchJSON(path, cacheKey, mock, dataPath = null, extraSource = nu
                 const res = await fetch(dataPath, { signal: AbortSignal.timeout(8000) });
                 if (res.ok) {
                     const payload = await res.json();
-                    const items = Array.isArray(payload) ? payload : payload.items;
+                    const items = Array.isArray(payload) ? payload : (payload.items || payload.trends);
                     if (Array.isArray(items) && items.length) {
                         writeCache(cacheKey, items);
                         markUpdated();

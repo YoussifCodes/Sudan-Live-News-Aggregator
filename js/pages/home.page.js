@@ -33,8 +33,35 @@ function init() {
 
     const store = createStore({ category: 'all', sourceType: 'all', query: '' });
     let newsLoaded = false;
+    // شارة توفير البيانات — يُنشئها JS فقط عند اكتشاف اتصال بطيء/توفير بيانات
+    function initDataSaverBadge() {
+        const conn = navigator.connection || {};
+        if (!conn.effectiveType && conn.saveData !== true) return; // غير مدعوم
+
+        const liveBadge = document.querySelector('[data-live-text]')?.parentElement;
+        if (!liveBadge) return;
+
+        const badge = document.createElement('div');
+        badge.id = 'data-saver-badge';
+        badge.className = 'inline-flex items-center gap-xs text-on-live-surface bg-live-surface px-sm py-xs rounded-sm border border-border-subtle';
+        badge.innerHTML = `
+            <span class="material-symbols-outlined text-label-sm" aria-hidden="true">data_saver_on</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">وضع توفير البيانات • <span class="ds-status"></span></span>`;
+        const statusEl = badge.querySelector('.ds-status');
+
+        const update = () => {
+            const slow = conn.saveData === true || ['slow-2g', '2g', '3g'].includes(conn.effectiveType);
+            if (slow && !badge.isConnected) liveBadge.insertAdjacentElement('afterend', badge);
+            else if (!slow && badge.isConnected) badge.remove();
+            if (statusEl) statusEl.textContent = conn.effectiveType || 'توفير بيانات';
+        };
+        update();
+        if (conn.addEventListener) conn.addEventListener('change', update);
+    }
+
     initConnectivity(store);
     initScrollHide(header);
+    initDataSaverBadge();
     initConnectivityBanner(header);
 
     /* ---------- الفلترة ---------- */

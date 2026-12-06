@@ -2,6 +2,7 @@
    تحديث حالة الاتصال والمصادر المتاحة */
 
 import { fetchSources } from '../api.js';
+import { initConnectivityBanner } from '../components/banners.comp.js';
 
 const STATUS_TEXT = {
     online: 'متصل',
@@ -11,6 +12,9 @@ const STATUS_TEXT = {
 function init() {
     const statusEl = document.getElementById('connection-status');
     const sourcesCountEl = document.getElementById('sources-count');
+
+    const header = document.getElementById('site-header');
+    if (header) initConnectivityBanner(header);
 
     function updateStatus() {
         if (!statusEl) return;

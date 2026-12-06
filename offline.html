@@ -241,8 +241,7 @@
                 </span>
             </div>
 
-            <div class="flex flex-col gap-md">
-
+            <div id="cached-feed-list" class="flex flex-col gap-md">
 
             </div>
 
@@ -287,7 +286,6 @@
     <script>
         (function () {
             const pills = document.querySelectorAll('.cached-pill');
-            const cards = document.querySelectorAll('.cached-card');
             const countEl = document.getElementById('cached-count');
 
             // إسناد صورة التصنيف لكل بطاقة محفوظة
@@ -321,7 +319,7 @@
                     });
 
                     let visible = 0;
-                    cards.forEach((card) => {
+                    document.querySelectorAll('.cached-card').forEach((card) => {
                         if (cat === 'all' || card.getAttribute('data-category') === cat) {
                             card.classList.remove('hidden');
                             visible++;
@@ -334,6 +332,7 @@
             });
         })();
     </script>
+    <script type="module" src="js/pages/offline.page.js"></script>
     <script src="js/theme.js" defer></script>
 
 
