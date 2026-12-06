@@ -1,29 +1,29 @@
 {
-  "generatedAt": 1796552055779,
+  "generatedAt": 1796580225985,
   "trends": [
     {
       "rank": 1,
-      "query": "sudan",
+      "query": "blue nile",
       "platform": "Sudan Live"
     },
     {
       "rank": 2,
-      "query": "war",
+      "query": "sudan war",
       "platform": "Sudan Live"
     },
     {
       "rank": 3,
-      "query": "السودان",
+      "query": "sudan",
       "platform": "Sudan Live"
     },
     {
       "rank": 4,
-      "query": "living",
+      "query": "war",
       "platform": "Sudan Live"
     },
     {
       "rank": 5,
-      "query": "sudanese",
+      "query": "emergency",
       "platform": "Sudan Live"
     }
   ]
