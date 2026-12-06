@@ -2,7 +2,7 @@
    الجلب الأولي، التحديث التلقائي، الفلترة، وتسجيل sw.js */
 
 import { createStore, initConnectivity } from '../store.js';
-import { fetchNews, fetchTrends, getLastUpdated } from '../api.js';
+import { fetchNews, fetchTrends, fetchGdelt, getLastUpdated } from '../api.js';
 import { REFRESH_INTERVAL_MS, SOURCE_TYPES } from '../config.js';
 import { renderNewsList, googleNewsUrl, categoryImageUrl } from '../components/news-card.comp.js';
 import { renderTrends } from '../components/trends.comp.js';
@@ -32,6 +32,7 @@ function init() {
     if (!header || !feedList) return;
 
     const store = createStore({ category: 'all', sourceType: 'all', query: '' });
+    let newsLoaded = false;
     initConnectivity(store);
     initScrollHide(header);
     initConnectivityBanner(header);
@@ -55,7 +56,8 @@ function init() {
         });
 
         if (feedCount) feedCount.textContent = `${visible} أخبار متاحة`;
-        if (emptyState) emptyState.classList.toggle('hidden', visible !== 0);
+        // لا نظهر حالة الفراغ قبل اكتمال أول جلب — أثناءها تظهر الـ skeletons
+        if (emptyState) emptyState.classList.toggle('hidden', !(newsLoaded && visible === 0));
     }
 
     function resetFilters() {
@@ -145,10 +147,21 @@ function init() {
         // نرسم أي بيانات حقيقية (api/data/cache) — الـ mock فقط يُبقي المحتوى الثابت الأغنى
         if (source !== 'mock' && Array.isArray(data) && data.length) {
             renderNewsList(feedList, data);
+        } else {
+            feedList.innerHTML = ''; // لا بيانات — أزل الـ skeletons ودع حالة الفراغ تظهر
         }
-        // عند الفشل يبقى المحتوى الثابت (mock HTML) كما هو — يعمل بدون JS net
+        newsLoaded = true;
         applyFilters();
         updateLiveBadge(liveBadge, new Date(getLastUpdated()));
+
+        // تحديث خلفي من GDELT (بطيء) — يستبدل القائمة عند نجاحه
+        fetchGdelt().then((items) => {
+            if (items && items.length) {
+                renderNewsList(feedList, items);
+                applyFilters();
+                updateLiveBadge(liveBadge, new Date(getLastUpdated()));
+            }
+        }).catch(() => { });
     }
 
     loadTrends();

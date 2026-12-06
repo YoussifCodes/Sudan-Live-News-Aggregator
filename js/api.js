@@ -5,50 +5,14 @@ import { API_BASE, ENDPOINTS, CACHE_KEYS } from './config.js';
 
 /* ---------- بيانات تجريبية احتياطية (تُستخدم فقط عند غياب API والكاش) ---------- */
 
-const MOCK_NEWS = [
-    {
-        id: 'm1', title: 'اجتماع طارئ في بورتسودان لتنسيق تدفق القوافل الإنسانية عبر معبر أدري الحدودي',
-        summary: 'بحثت مفوضية العون الإنساني مع وكالات الأمم المتحدة آليات تسريع وصول الإمدادات الطبية والغذائية إلى ولايات دارفور وكردفان قبل ذروة موسم الأمطار.',
-        source: 'سودان تربيون', sourceType: 'verified', category: 'humanitarian',
-        channelType: 'news', publishedAt: Date.now() - 12 * 60e3, mergedCount: 3, url: '#',
-    },
-    {
-        id: 'm2', title: 'شهود عيان يبلغون عن تحركات ميدانية متقطعة في المحور الشرقي لولاية الجزيرة',
-        summary: 'أفادت مصادر محلية على منصات التواصل بعودة الهدوء الحذر إلى عدة قرى شرق مدني وسط انقطاع متكرر في شبكات الاتصال الأرضية والمحمولة.',
-        source: 'قناة أخبار الخرطوم', sourceType: 'telegram', category: 'politics',
-        channelType: 'field', publishedAt: Date.now() - 24 * 60e3, mergedCount: 2, url: '#',
-    },
-    {
-        id: 'm3', title: 'وزارة الاتصالات تعلن حزمة إصلاحات طارئة لتقوية البنية التحتية للإنترنت في الولايات',
-        summary: 'تشمل الخطة ترقية محطات البث في المدن الكبرى وتوفير باقات بيانات منخفضة التكلفة للأسر ومكاتب الأعمال خلال المرحلة المقبلة.',
-        source: 'بوصلة التقنية', sourceType: 'verified', category: 'tech',
-        channelType: 'news', publishedAt: Date.now() - 40 * 60e3, mergedCount: 1, url: '#',
-    },
-    {
-        id: 'm4', title: 'المنتخب السوداني يختتم معسكره الإعدادي قبل المواجهة الحاسمة في التصفيات القارية',
-        summary: 'أدى صقور الجديان حصتهم التدريبية الأخيرة بصفوف مكتملة وسط تفاؤل الجهاز الفني بتحقيق نتيجة إيجابية تعزز حظوظ التأهل.',
-        source: 'الصدى الرياضي', sourceType: 'verified', category: 'sports',
-        channelType: 'news', publishedAt: Date.now() - 2 * 3600e3, mergedCount: 3, url: '#',
-    },
-];
-
-const MOCK_TRENDS = [
-    { rank: 1, query: 'الجزيرة', platform: 'Google Trends' },
-    { rank: 2, query: 'معبر أدري', platform: 'YouTube' },
-    { rank: 3, query: 'الجنيه', platform: 'Telegram' },
-    { rank: 4, query: 'القضارف', platform: 'Reddit' },
-    { rank: 5, query: 'المنتخب', platform: 'Google Trends' },
-];
-
-const MOCK_SOURCES = [
-    { id: 'sudan-tribune', name: 'سودان تربيون', type: 'verified' },
-    { id: 'telegram-public', name: 'قنوات تيليجرام العامة', type: 'telegram' },
-];
+const MOCK_NEWS = [];
+const MOCK_TRENDS = [];
+const MOCK_SOURCES = [];
 
 /* ---------- GDELT: API حقيقي مجاني بدون مفتاح (CORS-enabled) ---------- */
 
 const GDELT_URL = 'https://api.gdeltproject.org/api/v2/doc/doc'
-    + '?query=sudan&mode=artlist&maxrecords=75&format=json&sort=hybridrel';
+    + '?query=sudan%20sourcelang%3Aarabic&mode=artlist&maxrecords=75&format=json&sort=hybridrel';
 
 const CATEGORY_KEYWORDS = {
     politics: ['سياس', 'حرب', 'حكوم', 'انتخاب', 'رئيس', 'وزير', 'قمة', 'مفاوض', 'أمن', 'جيش', 'قوات', 'conflict', 'government', 'military', 'ceasefire'],
@@ -92,11 +56,11 @@ function normalizeGdelt(payload) {
 }
 
 /** جلب من GDELT مباشرة — يعيد null عند الفشل (rate limit/شبكة) */
-async function fetchGdelt() {
+export async function fetchGdelt() {
     try {
         const res = await fetch(GDELT_URL, {
             headers: { 'Accept': 'application/json' },
-            signal: AbortSignal.timeout(10000),
+            signal: AbortSignal.timeout ? AbortSignal.timeout(20000) : undefined,
         });
         if (!res.ok) return null;
         const items = normalizeGdelt(await res.json());
@@ -185,7 +149,8 @@ export function getLastUpdated() {
 }
 
 export function fetchNews() {
-    return fetchJSON(ENDPOINTS.news, CACHE_KEYS.news, MOCK_NEWS, 'data/news.json', fetchGdelt);
+    // مسار سريع: data/news.json المحلي أولاً — GDELT يُستدعى خلفياً عبر fetchGdelt()
+    return fetchJSON(ENDPOINTS.news, CACHE_KEYS.news, MOCK_NEWS, 'data/news.json');
 }
 
 export function fetchTrends() {

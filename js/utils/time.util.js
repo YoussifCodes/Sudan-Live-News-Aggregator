@@ -16,25 +16,25 @@ export function timeAgo(date) {
     const then = new Date(date).getTime();
     if (Number.isNaN(then)) return '';
 
-    let seconds = Math.max(0, Math.floor((Date.now() - then) / 1000));
+    const seconds = Math.max(0, Math.floor((Date.now() - then) / 1000));
     if (seconds < 60) return 'الآن';
 
+    // [secondsLimit, divisor, suffix] — القيمة دائماً بالثواني الأصلية
     const steps = [
-        { limit: 3600, div: 60, suffix: 'دقيقة' },
-        { limit: 86400, div: 3600, suffix: 'ساعة' },
-        { limit: 2592000, div: 86400, suffix: 'يوم' },
-        { limit: 31536000, div: 2592000, suffix: 'شهر' },
-        { limit: Infinity, div: 31536000, suffix: 'سنة' },
+        [3600, 60, 'دقيقة'],
+        [86400, 3600, 'ساعة'],
+        [2592000, 86400, 'يوم'],
+        [31536000, 2592000, 'شهر'],
+        [Infinity, 31536000, 'سنة'],
     ];
 
-    for (const s of steps) {
-        if (seconds < s.limit) {
-            const value = Math.floor(seconds / s.div);
-            const label = DUAL[s.suffix] && value === 2 ? DUAL[s.suffix]
-                : `${toArabicNumber(value)} ${s.suffix}`;
+    for (const [limit, div, suffix] of steps) {
+        if (seconds < limit) {
+            const value = Math.floor(seconds / div);
+            const label = DUAL[suffix] && value === 2 ? DUAL[suffix]
+                : `${toArabicNumber(value)} ${suffix}`;
             return `منذ ${label}`;
         }
-        seconds = Math.floor(seconds / s.div);
     }
     return '';
 }

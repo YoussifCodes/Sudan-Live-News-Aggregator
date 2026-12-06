@@ -14,14 +14,21 @@ const OUT_FILE = join(OUT_DIR, 'news.json');
 /* ---------- المصادر ---------- */
 /* ملاحظة: تحقق من روابط RSS الصحيحة لكل مصدر before الاعتماد عليها */
 const FEEDS = [
+    { name: 'دبنجا', url: 'https://www.dabangasudan.org/en/feed', sourceType: 'verified' },
+    { name: 'النيلين', url: 'https://alnilin.com/?feed=rss2', sourceType: 'verified' },
+    { name: 'فيتو جيت', url: 'https://www.vetogate.com/rss.xml', sourceType: 'verified' },
+    { name: 'شروق نيوز', url: 'https://shorouknews.com/rss', sourceType: 'verified' },
     { name: 'الجزيرة', url: 'https://www.aljazeera.com/xml/rss/all.xml', sourceType: 'verified' },
-    // أضف هنا خلاصات سودانية، مثال:
+    // أضف هنا خلاصات سودانية أخرى أو قنوات تيليجرام:
     // { name: 'سودان تربيون', url: 'https://example.com/feed', sourceType: 'verified' },
     // { name: 'قناة أخبار الخرطوم', url: 'https://t.me/s/channelname', sourceType: 'telegram' },
 ];
 
 const PER_FEED_LIMIT = 15;
 const TOTAL_LIMIT = 60;
+
+/* فلتر الصلة بالسودان — يُسقط الأخبار غير المرتبطة حتى من المصادر العامة */
+const SUDAN_RE = /sudan|سودان|خرطوم|دارفور|كردفان|الجزيرة|أدري|ادري|بورتسودان|دنقلا|مدني|أم درمان|ام درمان|الأبيض|الابيض|نيالا|الجنينة|فاشر|كوستي|الرهد|القضارف|بحر الغراب|نهر النيل/i;
 
 /* ---------- تصنيف تلقائي بالكلمات المفتاحية ---------- */
 const CATEGORY_KEYWORDS = {
@@ -106,7 +113,9 @@ async function main() {
             });
             if (!res.ok) throw new Error(`HTTP ${res.status}`);
             const xml = await res.text();
-            const items = parseRSS(xml).slice(0, PER_FEED_LIMIT);
+            const items = parseRSS(xml)
+                .filter((it) => SUDAN_RE.test(`${it.title} ${it.summary}`))
+                .slice(0, PER_FEED_LIMIT);
             items.forEach((it, i) => all.push({
                 id: `${feed.name}-${i}-${it.publishedAt}`,
                 ...it,
