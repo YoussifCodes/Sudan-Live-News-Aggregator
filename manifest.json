@@ -1,0 +1,27 @@
+{
+    "name": "أخبار السودان اللحظية",
+    "short_name": "سودان لايف",
+    "description": "مجمّع أخبار السودان اللحظي — محركات البحث ووسائل التواصل وقنوات تيليجرام العامة في مكان واحد.",
+    "dir": "rtl",
+    "lang": "ar",
+    "start_url": "./index.html",
+    "scope": "./",
+    "display": "standalone",
+    "orientation": "portrait-primary",
+    "background_color": "#F8FAFC",
+    "theme_color": "#1E3A8A",
+    "icons": [
+        {
+            "src": "assets/icons/logo.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        },
+        {
+            "src": "assets/icons/logo.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "maskable"
+        }
+    ]
+}

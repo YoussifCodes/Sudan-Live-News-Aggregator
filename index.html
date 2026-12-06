@@ -138,6 +138,8 @@
             } catch (e) { }
         })();
     </script>
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#1E3A8A">
 </head>
 
 <body class="bg-surface text-on-surface font-body antialiased">
@@ -159,7 +161,7 @@
                     <div
                         class="inline-flex items-center gap-xs px-sm py-xs rounded-full bg-live-surface border border-border-subtle">
                         <span class="w-1.5 h-1.5 rounded-full bg-live-indicator shrink-0" aria-hidden="true"></span>
-                        <span data-design-text-token="label-sm"
+                        <span data-design-text-token="label-sm" data-live-text
                             class="font-label text-label-sm text-on-live-surface tabular-nums">
                             محدّث منذ دقيقتين • تحديث تلقائي
                         </span>
@@ -285,7 +287,8 @@
                         موضوعات</span>
                 </div>
 
-                <div class="grid grid-cols-2 gap-sm pb-xs md:grid-cols-3 lg:grid-cols-5">
+                <div id="trends-strip"
+                    class="grid grid-cols-2 gap-sm pb-xs md:grid-cols-3 lg:grid-cols-5">
                     <!-- Trending #1 -->
                     <button type="button" data-trend-query="الجزيرة" data-component-id="card-interactive"
                         data-component-type="card" data-component-variant="interactive"
@@ -389,6 +392,9 @@
                     <article data-category="humanitarian" data-source-type="verified" data-component-id="card-outlined"
                         data-component-type="card" data-component-variant="outlined"
                         class="news-card bg-surface-card border border-border-subtle rounded-lg p-lg flex flex-col gap-sm">
+                        <img src="assets/img/placeholder.svg" alt="" loading="lazy"
+                            onerror="this.onerror=null;this.src='assets/img/placeholder.svg'"
+                            class="w-full h-44 object-cover rounded-md border border-border-subtle bg-surface-muted">
                         <header class="flex items-center justify-between gap-sm">
                             <span data-component-id="chip-source-verified" data-component-type="chip"
                                 data-component-variant="assist"
@@ -430,6 +436,9 @@
                     <article data-category="politics" data-source-type="telegram" data-component-id="card-outlined"
                         data-component-type="card" data-component-variant="outlined"
                         class="news-card bg-surface-card border border-border-subtle rounded-lg p-lg flex flex-col gap-sm">
+                        <img src="assets/img/placeholder.svg" alt="" loading="lazy"
+                            onerror="this.onerror=null;this.src='assets/img/placeholder.svg'"
+                            class="w-full h-44 object-cover rounded-md border border-border-subtle bg-surface-muted">
                         <header class="flex items-center justify-between gap-sm">
                             <a href="source.html" data-component-id="chip-source-telegram"
                                 data-component-type="chip" data-component-variant="assist"
@@ -469,6 +478,9 @@
                     <article data-category="economy" data-source-type="verified" data-component-id="card-outlined"
                         data-component-type="card" data-component-variant="outlined"
                         class="news-card bg-surface-card border border-border-subtle rounded-lg p-lg flex flex-col gap-sm">
+                        <img src="assets/img/placeholder.svg" alt="" loading="lazy"
+                            onerror="this.onerror=null;this.src='assets/img/placeholder.svg'"
+                            class="w-full h-44 object-cover rounded-md border border-border-subtle bg-surface-muted">
                         <header class="flex items-center justify-between gap-sm">
                             <span data-component-id="chip-source-verified" data-component-type="chip"
                                 data-component-variant="assist"
@@ -510,6 +522,9 @@
                     <article data-category="economy" data-source-type="telegram" data-component-id="card-outlined"
                         data-component-type="card" data-component-variant="outlined"
                         class="news-card bg-surface-card border border-border-subtle rounded-lg p-lg flex flex-col gap-sm">
+                        <img src="assets/img/placeholder.svg" alt="" loading="lazy"
+                            onerror="this.onerror=null;this.src='assets/img/placeholder.svg'"
+                            class="w-full h-44 object-cover rounded-md border border-border-subtle bg-surface-muted">
                         <header class="flex items-center justify-between gap-sm">
                             <a href="source.html" data-component-id="chip-source-telegram"
                                 data-component-type="chip" data-component-variant="assist"
@@ -549,6 +564,9 @@
                     <article data-category="politics" data-source-type="verified" data-component-id="card-outlined"
                         data-component-type="card" data-component-variant="outlined"
                         class="news-card bg-surface-card border border-border-subtle rounded-lg p-lg flex flex-col gap-sm">
+                        <img src="assets/img/placeholder.svg" alt="" loading="lazy"
+                            onerror="this.onerror=null;this.src='assets/img/placeholder.svg'"
+                            class="w-full h-44 object-cover rounded-md border border-border-subtle bg-surface-muted">
                         <header class="flex items-center justify-between gap-sm">
                             <span data-component-id="chip-source-verified" data-component-type="chip"
                                 data-component-variant="assist"
@@ -590,6 +608,9 @@
                     <article data-category="sports" data-source-type="verified" data-component-id="card-outlined"
                         data-component-type="card" data-component-variant="outlined"
                         class="news-card bg-surface-card border border-border-subtle rounded-lg p-lg flex flex-col gap-sm">
+                        <img src="assets/img/placeholder.svg" alt="" loading="lazy"
+                            onerror="this.onerror=null;this.src='assets/img/placeholder.svg'"
+                            class="w-full h-44 object-cover rounded-md border border-border-subtle bg-surface-muted">
                         <header class="flex items-center justify-between gap-sm">
                             <span data-component-id="chip-source-verified" data-component-type="chip"
                                 data-component-variant="assist"
@@ -631,6 +652,9 @@
                     <article data-category="tech" data-source-type="verified" data-component-id="card-outlined"
                         data-component-type="card" data-component-variant="outlined"
                         class="news-card bg-surface-card border border-border-subtle rounded-lg p-lg flex flex-col gap-sm">
+                        <img src="assets/img/placeholder.svg" alt="" loading="lazy"
+                            onerror="this.onerror=null;this.src='assets/img/placeholder.svg'"
+                            class="w-full h-44 object-cover rounded-md border border-border-subtle bg-surface-muted">
                         <header class="flex items-center justify-between gap-sm">
                             <span data-component-id="chip-source-verified" data-component-type="chip"
                                 data-component-variant="assist"
@@ -715,155 +739,7 @@
 
     </div>
 
-    <script>
-        (function () {
-            const searchInput = document.getElementById('news-search-input');
-            const categoryPills = document.querySelectorAll('.category-pill');
-            const sourceBtn = document.getElementById('source-filter-btn');
-            const sourceMenu = document.getElementById('source-dropdown-menu');
-            const sourceLabel = document.getElementById('source-filter-label');
-            const sourceOptions = document.querySelectorAll('.source-option');
-            const trendCards = document.querySelectorAll('.trend-card');
-            const newsCards = document.querySelectorAll('.news-card');
-            const feedCount = document.getElementById('feed-count');
-            const emptyState = document.getElementById('empty-feed-state');
-            const resetBtn = document.getElementById('reset-filters-btn');
-
-            let activeCategory = 'all';
-            let activeSourceType = 'all';
-            let searchQuery = '';
-
-            function applyFilters() {
-                let visibleCount = 0;
-                const q = searchQuery.trim().toLowerCase();
-
-                newsCards.forEach((card) => {
-                    const cat = card.getAttribute('data-category');
-                    const src = card.getAttribute('data-source-type');
-                    const text = card.innerText.toLowerCase();
-
-                    const matchCat = activeCategory === 'all' || cat === activeCategory;
-                    const matchSrc = activeSourceType === 'all' || src === activeSourceType;
-                    const matchQuery = !q || text.includes(q);
-
-                    if (matchCat && matchSrc && matchQuery) {
-                        card.classList.remove('hidden');
-                        visibleCount++;
-                    } else {
-                        card.classList.add('hidden');
-                    }
-                });
-
-                feedCount.textContent = visibleCount + ' أخبار متاحة';
-                if (visibleCount === 0) {
-                    emptyState.classList.remove('hidden');
-                } else {
-                    emptyState.classList.add('hidden');
-                }
-            }
-
-            categoryPills.forEach((pill) => {
-                pill.addEventListener('click', () => {
-                    activeCategory = pill.getAttribute('data-category');
-                    categoryPills.forEach((p) => {
-                        const isSelected = p === pill;
-                        p.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
-                        if (isSelected) {
-                            p.classList.remove('bg-surface-card', 'text-text-secondary', 'border-border-subtle', 'hover:bg-surface-muted');
-                            p.classList.add('bg-primary', 'text-on-primary', 'border-primary');
-                        } else {
-                            p.classList.remove('bg-primary', 'text-on-primary', 'border-primary');
-                            p.classList.add('bg-surface-card', 'text-text-secondary', 'border-border-subtle', 'hover:bg-surface-muted');
-                        }
-                    });
-                    applyFilters();
-                });
-            });
-
-            sourceBtn.addEventListener('click', (e) => {
-                e.stopPropagation();
-                const expanded = sourceBtn.getAttribute('aria-expanded') === 'true';
-                sourceBtn.setAttribute('aria-expanded', String(!expanded));
-                sourceMenu.classList.toggle('hidden');
-            });
-
-            document.addEventListener('click', () => {
-                sourceMenu.classList.add('hidden');
-                sourceBtn.setAttribute('aria-expanded', 'false');
-            });
-
-            sourceOptions.forEach((opt) => {
-                opt.addEventListener('click', () => {
-                    activeSourceType = opt.getAttribute('data-source-type');
-                    sourceLabel.textContent = opt.querySelector('span').textContent;
-                    sourceOptions.forEach((o) => {
-                        const check = o.querySelector('.source-check');
-                        if (o === opt) {
-                            check.classList.remove('hidden');
-                        } else {
-                            check.classList.add('hidden');
-                        }
-                    });
-                    sourceMenu.classList.add('hidden');
-                    sourceBtn.setAttribute('aria-expanded', 'false');
-                    applyFilters();
-                });
-            });
-
-            searchInput.addEventListener('input', (e) => {
-                searchQuery = e.target.value;
-                applyFilters();
-            });
-
-            trendCards.forEach((card) => {
-                card.addEventListener('click', () => {
-                    const q = card.getAttribute('data-trend-query') || '';
-                    searchInput.value = q;
-                    searchQuery = q;
-                    applyFilters();
-                });
-            });
-
-            if (resetBtn) {
-                resetBtn.addEventListener('click', () => {
-                    activeCategory = 'all';
-                    activeSourceType = 'all';
-                    searchQuery = '';
-                    searchInput.value = '';
-                    sourceLabel.textContent = 'كل المصادر';
-                    categoryPills[0].click();
-                });
-            }
-
-            // إخفاء/إظهار الهيدر عند التمرير (نمط تويتر):
-            // يختفي عند النزول لأسفل ويظهر عند الصعود لأعلى
-            const siteHeader = document.getElementById('site-header');
-            let lastScrollY = window.scrollY;
-            let scrollTicking = false;
-
-            function onScroll() {
-                const currentY = window.scrollY;
-                const delta = currentY - lastScrollY;
-
-                if (Math.abs(delta) > 4) {
-                    if (currentY > 140 && delta > 0) {
-                        siteHeader.classList.add('-translate-y-full');
-                    } else if (delta < 0 || currentY <= 140) {
-                        siteHeader.classList.remove('-translate-y-full');
-                    }
-                    lastScrollY = currentY;
-                }
-                scrollTicking = false;
-            }
-
-            window.addEventListener('scroll', () => {
-                if (!scrollTicking) {
-                    window.requestAnimationFrame(onScroll);
-                    scrollTicking = true;
-                }
-            }, { passive: true });
-        })();
-    </script>
+    <script type="module" src="js/pages/home.page.js"></script>
     <script src="js/theme.js" defer></script>
 
 

@@ -122,6 +122,8 @@
             } catch (e) { }
         })();
     </script>
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#1E3A8A">
 </head>
 
 <body class="bg-surface text-on-surface font-body antialiased">
@@ -244,6 +246,9 @@
                 <article data-category="humanitarian" data-component-id="card-outlined" data-component-type="card"
                     data-component-variant="outlined"
                     class="cached-card bg-surface-card border border-border-subtle rounded-lg p-lg flex flex-col gap-sm">
+                    <img src="assets/img/placeholder.svg" alt="" loading="lazy"
+                        onerror="this.onerror=null;this.src='assets/img/placeholder.svg'"
+                        class="w-full h-44 object-cover rounded-md border border-border-subtle bg-surface-muted">
                     <header class="flex items-center justify-between gap-sm">
                         <div class="flex items-center gap-xs">
                             <span
@@ -295,6 +300,9 @@
                 <article data-category="politics" data-component-id="card-outlined" data-component-type="card"
                     data-component-variant="outlined"
                     class="cached-card bg-surface-card border border-border-subtle rounded-lg p-lg flex flex-col gap-sm">
+                    <img src="assets/img/placeholder.svg" alt="" loading="lazy"
+                        onerror="this.onerror=null;this.src='assets/img/placeholder.svg'"
+                        class="w-full h-44 object-cover rounded-md border border-border-subtle bg-surface-muted">
                     <header class="flex items-center justify-between gap-sm">
                         <div class="flex items-center gap-xs">
                             <span
@@ -344,6 +352,9 @@
                 <article data-category="economy" data-component-id="card-outlined" data-component-type="card"
                     data-component-variant="outlined"
                     class="cached-card bg-surface-card border border-border-subtle rounded-lg p-lg flex flex-col gap-sm">
+                    <img src="assets/img/placeholder.svg" alt="" loading="lazy"
+                        onerror="this.onerror=null;this.src='assets/img/placeholder.svg'"
+                        class="w-full h-44 object-cover rounded-md border border-border-subtle bg-surface-muted">
                     <header class="flex items-center justify-between gap-sm">
                         <div class="flex items-center gap-xs">
                             <span
@@ -395,6 +406,9 @@
                 <article data-category="sports" data-component-id="card-outlined" data-component-type="card"
                     data-component-variant="outlined"
                     class="cached-card bg-surface-card border border-border-subtle rounded-lg p-lg flex flex-col gap-sm">
+                    <img src="assets/img/placeholder.svg" alt="" loading="lazy"
+                        onerror="this.onerror=null;this.src='assets/img/placeholder.svg'"
+                        class="w-full h-44 object-cover rounded-md border border-border-subtle bg-surface-muted">
                     <header class="flex items-center justify-between gap-sm">
                         <div class="flex items-center gap-xs">
                             <span
@@ -446,6 +460,9 @@
                 <article data-category="tech" data-component-id="card-outlined" data-component-type="card"
                     data-component-variant="outlined"
                     class="cached-card bg-surface-card border border-border-subtle rounded-lg p-lg flex flex-col gap-sm">
+                    <img src="assets/img/placeholder.svg" alt="" loading="lazy"
+                        onerror="this.onerror=null;this.src='assets/img/placeholder.svg'"
+                        class="w-full h-44 object-cover rounded-md border border-border-subtle bg-surface-muted">
                     <header class="flex items-center justify-between gap-sm">
                         <div class="flex items-center gap-xs">
                             <span
@@ -531,6 +548,21 @@
             const pills = document.querySelectorAll('.cached-pill');
             const cards = document.querySelectorAll('.cached-card');
             const countEl = document.getElementById('cached-count');
+
+            // إسناد صورة التصنيف لكل بطاقة محفوظة
+            const CATEGORY_IMAGES = {
+                politics: 'assets/img/category-politics.svg',
+                humanitarian: 'assets/img/category-humanitarian.svg',
+                economy: 'assets/img/category-economy.svg',
+                sports: 'assets/img/category-sports.svg',
+                tech: 'assets/img/category-tech.svg',
+            };
+            cards.forEach((card) => {
+                const img = card.querySelector('img');
+                if (img) {
+                    img.setAttribute('src', CATEGORY_IMAGES[card.getAttribute('data-category')] || 'assets/img/placeholder.svg');
+                }
+            });
 
             pills.forEach((pill) => {
                 pill.addEventListener('click', () => {

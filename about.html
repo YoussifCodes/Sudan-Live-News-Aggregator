@@ -111,13 +111,15 @@
             } catch (e) { }
         })();
     </script>
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#1E3A8A">
 </head>
 
 <body class="bg-surface text-on-surface font-body antialiased">
     <div class="min-h-[884px] flex flex-col bg-surface" data-stitch-vh="min-h-[884px]===min-h-screen">
 
         <!-- 1. Top Contextual Header -->
-        <header class="sticky top-0 z-30 bg-surface-card border-b border-border-subtle">
+        <header class="sticky top-0 z-30 bg-surface-card border-b border-border-subtle transition-transform duration-200 ease-out will-change-transform">
             <div class="max-w-5xl mx-auto px-lg py-md flex items-center gap-sm">
                 <a href="index.html" aria-label="العودة إلى الرئيسية"
                     class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface-muted text-on-surface border border-border-subtle hover:border-primary shrink-0">
@@ -127,9 +129,13 @@
                     class="font-headline text-headline-md text-on-surface text-balance">
                     عن المنصة وسياسة النشر
                 </h1>
+                <span id="connection-status"
+                    class="ms-auto inline-flex items-center gap-xs px-sm py-xs rounded-full bg-live-surface text-live-indicator border border-border-subtle font-label text-label-sm whitespace-nowrap">
+                    متصل
+                </span>
                 <button type="button" data-theme-toggle aria-label="تبديل الوضع الليلي أو النهاري"
                     title="تبديل المظهر"
-                    class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface-muted text-on-surface border border-border-subtle hover:border-primary shrink-0 ms-auto">
+                    class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface-muted text-on-surface border border-border-subtle hover:border-primary shrink-0">
                     <span class="material-symbols-outlined text-headline-md" data-theme-toggle-icon
                         aria-hidden="true">dark_mode</span>
                 </button>
@@ -170,6 +176,7 @@
                 </div>
                 <p data-design-text-token="body-md" class="font-body text-body-md text-text-secondary text-pretty">
                     تعتمد المنصة على فهرسة وتجميع التحديثات الفورية من المصادر المفتوحة والمنصات الإخبارية التالية:
+                    <span id="sources-count" class="text-text-tertiary"></span>
                 </p>
                 <div class="grid grid-cols-2 sm:grid-cols-3 gap-sm">
                     <div
@@ -288,6 +295,7 @@
         </footer>
 
     </div>
+    <script type="module" src="js/pages/about.page.js"></script>
     <script src="js/theme.js" defer></script>
 
 
