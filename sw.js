@@ -19,6 +19,8 @@ const CORE_ASSETS = [
     'assets/icons/logo.svg',
     'assets/icons/favicon.svg',
     'assets/icons/sprite.svg',
+    'assets/img/logo.png',
+    'assets/img/logo1.png',
     'assets/img/placeholder.svg',
     'assets/img/category-politics.svg',
     'assets/img/category-humanitarian.svg',

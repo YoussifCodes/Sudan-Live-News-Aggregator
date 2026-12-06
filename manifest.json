@@ -12,15 +12,21 @@
     "theme_color": "#1E3A8A",
     "icons": [
         {
-            "src": "assets/icons/logo.svg",
-            "sizes": "any",
-            "type": "image/svg+xml",
+            "src": "assets/img/logo.png",
+            "sizes": "1254x1254",
+            "type": "image/png",
             "purpose": "any"
         },
         {
             "src": "assets/icons/logo.svg",
             "sizes": "any",
             "type": "image/svg+xml",
+            "purpose": "any"
+        },
+        {
+            "src": "assets/img/logo.png",
+            "sizes": "1254x1254",
+            "type": "image/png",
             "purpose": "maskable"
         }
     ]

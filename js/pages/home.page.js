@@ -9,6 +9,7 @@ import { renderTrends } from '../components/trends.comp.js';
 import { bindCategoryPills, bindSearch, initSourceDropdown, setActivePill } from '../components/filters.comp.js';
 import { initScrollHide, updateLiveBadge } from '../components/header.comp.js';
 import { initConnectivityBanner } from '../components/banners.comp.js';
+import { mountInFeedAds, initAdZones } from '../components/ad-slot.comp.js';
 
 const CATEGORY_LABELS = {
     all: 'كل التصنيفات', politics: 'سياسي', humanitarian: 'إنساني',
@@ -62,6 +63,7 @@ function init() {
     initConnectivity(store);
     initScrollHide(header);
     initDataSaverBadge();
+    initAdZones(); // يملأ مناطق [data-ad-zone] إن كانت الإعلانات مفعّلة
     initConnectivityBanner(header);
 
     /* ---------- الفلترة ---------- */
@@ -174,6 +176,7 @@ function init() {
         // نرسم أي بيانات حقيقية (api/data/cache) — الـ mock فقط يُبقي المحتوى الثابت الأغنى
         if (source !== 'mock' && Array.isArray(data) && data.length) {
             renderNewsList(feedList, data);
+            mountInFeedAds(feedList); // زراعة إعلان بعد كل 5 بطاقات
         } else {
             feedList.innerHTML = ''; // لا بيانات — أزل الـ skeletons ودع حالة الفراغ تظهر
         }
@@ -185,6 +188,7 @@ function init() {
         fetchGdelt().then((items) => {
             if (items && items.length) {
                 renderNewsList(feedList, items);
+                mountInFeedAds(feedList);
                 applyFilters();
                 updateLiveBadge(liveBadge, new Date(getLastUpdated()));
             }

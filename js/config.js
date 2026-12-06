@@ -50,3 +50,23 @@ export const SOCIAL_PLATFORMS = {
     twitter: { label: 'تويتر / X', sourceType: 'verified' },
     facebook: { label: 'فيسبوك', sourceType: 'verified' },
 };
+
+/* ---------- نظام الإعلانات ----------
+   enabled: false افتراضياً — لا تُحمَّل أي شبكة إعلانية.
+   عند التفعيل: عيّن provider appropriate ('adsense'|'custom') وأضف creative loader
+   في ad-slot.comp.js. كل المناطق تُطوى (display:none) إن لم يوجد إعلان نشط. */
+export const AD_CONFIG = {
+    enabled: false,
+    provider: 'none',           // 'none' | 'custom' | 'adsense'
+    inFeedEvery: 5,             // إعلان داخل الفيد بعد كل N بطاقة
+    zones: {
+        inFeed: true,           // داخل قائمة الأخبار
+        trends: true,           // أسفل شريط الترندات
+        footer: true,           // فوق الفوتر
+    },
+    minHeight: {                // حجز مساحة chống CLS — تُزال عند إخفاء الإعلان
+        inFeed: 90,
+        trends: 50,
+        footer: 90,
+    },
+};

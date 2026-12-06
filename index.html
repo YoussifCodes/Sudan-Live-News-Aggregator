@@ -128,6 +128,42 @@
         .live-dot-pulse {
             animation: livePulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
         }
+        /* مواضع الإعلانات — بطاقة خفيفة مع تسمية "إعلان"، تنهار تماماً عند الإخفاء */
+        .ad-slot {
+            border: 1px dashed var(--color-border-subtle);
+            border-radius: var(--radius-lg);
+            background: var(--color-surface-muted);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .ad-slot__inner {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: var(--space-xs);
+            padding: var(--space-sm);
+        }
+
+        .ad-slot__label {
+            letter-spacing: 0.05em;
+        }
+
+        .ad-slot__creative {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .ad-slot__creative:empty {
+            display: none;
+        }
     </style>
     <link rel="stylesheet" href="assets/css/01-tokens.css">
     <script>
@@ -139,6 +175,19 @@
         })();
     </script>
     <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" href="assets/img/logo.png">
+    <link rel="apple-touch-icon" href="assets/img/logo.png">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ar_SD">
+    <meta property="og:title" content="الأخبار السودانية المباشرة | Sudan Live News">
+    <meta property="og:description" content="مجمع أخبار السودان المباشر — قنوات تيليجرام، المصادر الموثوقة، والموضوعات الرائجة.">
+    <meta property="og:image" content="assets/img/og-image.png">
+    <meta property="og:image:width" content="1672">
+    <meta property="og:image:height" content="941">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="الأخبار السودانية المباشرة | Sudan Live News">
+    <meta name="twitter:description" content="مجمع أخبار السودان المباشر — قنوات تيليجرام، المصادر الموثوقة، والموضوعات الرائجة.">
+    <meta name="twitter:image" content="assets/img/og-image.png">
     <meta name="theme-color" content="#1E3A8A">
 </head>
 
@@ -154,7 +203,8 @@
                         <span class="inline-block w-2.5 h-2.5 rounded-full bg-live-indicator live-dot-pulse shrink-0"
                             aria-hidden="true"></span>
                         <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">
-                            أخبار السودان اللحظية
+                            <img src="assets/img/logo1.png" alt="أخبار السودان اللحظية" width="2172" height="724"
+                                class="h-14 w-auto">
                         </h1>
                     </div>
 
@@ -290,6 +340,8 @@
                 <div id="trends-strip"
                     class="grid grid-cols-2 gap-sm pb-xs md:grid-cols-3 lg:grid-cols-5">
                 </div>
+                <!-- منطقة إعلان الترندات — تُملأ ديناميكياً إن فُعّلت -->
+                <div data-ad-zone="trends" class="empty:hidden"></div>
             </section>
 
             <!-- 4. Main News Feed (Single-column cards) -->
@@ -342,6 +394,9 @@
             </section>
 
         </main>
+
+        <!-- منطقة إعلان سفلية — فوق الفوتر، لا تحجب شريط الحالة -->
+        <div data-ad-zone="footer" class="max-w-3xl w-full mx-auto px-lg empty:hidden"></div>
 
         <!-- 5. Bottom Minimal Footer -->
         <footer class="bg-surface-card border-t border-border-subtle mt-auto">
