@@ -144,7 +144,8 @@
     <div class="min-h-[884px] flex flex-col bg-surface" data-stitch-vh="min-h-[884px]===min-h-screen">
 
         <!-- 1. Top Sticky Header -->
-        <header class="sticky top-0 z-30 bg-surface-card border-b border-border-subtle">
+        <header id="site-header"
+            class="sticky top-0 z-30 bg-surface-card border-b border-border-subtle transition-transform duration-200 ease-out will-change-transform">
             <div class="max-w-5xl mx-auto px-lg py-md flex flex-col gap-sm">
                 <div class="flex flex-wrap items-center justify-between gap-sm">
                     <div class="flex items-center gap-sm">
@@ -833,6 +834,34 @@
                     categoryPills[0].click();
                 });
             }
+
+            // إخفاء/إظهار الهيدر عند التمرير (نمط تويتر):
+            // يختفي عند النزول لأسفل ويظهر عند الصعود لأعلى
+            const siteHeader = document.getElementById('site-header');
+            let lastScrollY = window.scrollY;
+            let scrollTicking = false;
+
+            function onScroll() {
+                const currentY = window.scrollY;
+                const delta = currentY - lastScrollY;
+
+                if (Math.abs(delta) > 4) {
+                    if (currentY > 140 && delta > 0) {
+                        siteHeader.classList.add('-translate-y-full');
+                    } else if (delta < 0 || currentY <= 140) {
+                        siteHeader.classList.remove('-translate-y-full');
+                    }
+                    lastScrollY = currentY;
+                }
+                scrollTicking = false;
+            }
+
+            window.addEventListener('scroll', () => {
+                if (!scrollTicking) {
+                    window.requestAnimationFrame(onScroll);
+                    scrollTicking = true;
+                }
+            }, { passive: true });
         })();
     </script>
     <script src="js/theme.js" defer></script>
