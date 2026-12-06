@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أخبار السودان اللحظية — وضع عدم الاتصال</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+        globalThis.tailwind = globalThis.tailwind || {};
+        globalThis.tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#1E3A8A',
+                        'on-primary': '#FFFFFF',
+                        'primary-container': '#EFF0FF',
+                        'on-primary-container': '#00164E',
+                        'surface': '#F8FAFC',
+                        'on-surface': '#0F172A',
+                        'surface-card': '#FFFFFF',
+                        'on-surface-card': '#0F172A',
+                        'surface-muted': '#F1F5F9',
+                        'on-surface-muted': '#475569',
+                        'border-subtle': '#E2E8F0',
+                        'text-secondary': '#475569',
+                        'text-tertiary': '#64748B',
+                        'live-indicator': '#10B981',
+                        'live-surface': '#F4FFF6',
+                        'on-live-surface': '#005236',
+                        'warning-surface': '#FFEDE3',
+                        'on-warning-surface': '#6E3900',
+                        'warning-border': '#FFB77D',
+                        'offline-surface': '#FEF3C7',
+                        'on-offline-surface': '#92400E',
+                    },
+                    borderRadius: {
+                        'sm': '4px',
+                        'DEFAULT': '8px',
+                        'md': '10px',
+                        'lg': '12px',
+                        'full': '9999px',
+                    },
+                    spacing: {
+                        'xs': '4px',
+                        'sm': '8px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '24px',
+                        'section': '24px',
+                        'page-margin': '16px',
+                    },
+                    fontFamily: {
+                        'headline': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+                        'title': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+                        'body': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+                        'label': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+                    },
+                    fontSize: {
+                        'headline-lg': ['20px', {lineHeight: '28px', letterSpacing: '0px', fontWeight: '700'}],
+                        'headline-md': ['17px', {lineHeight: '26px', letterSpacing: '0px', fontWeight: '700'}],
+                        'title-sm': ['14px', {lineHeight: '20px', letterSpacing: '0px', fontWeight: '600'}],
+                        'body-md': ['14px', {lineHeight: '22px', letterSpacing: '0px', fontWeight: '400'}],
+                        'label-md': ['13px', {lineHeight: '18px', letterSpacing: '0px', fontWeight: '500'}],
+                        'label-sm': ['12px', {lineHeight: '16px', letterSpacing: '0px', fontWeight: '500'}],
+                        'label-xs': ['11px', {lineHeight: '14px', letterSpacing: '0px', fontWeight: '600'}],
+                    },
+                    transitionDuration: {
+                        'state-change': '120ms',
+                        'surface-enter': '180ms',
+                    },
+                    transitionDelay: {
+                        'state-change': '0ms',
+                        'surface-enter': '0ms',
+                    },
+                    transitionTimingFunction: {
+                        'state-change': 'ease-out',
+                        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+                    },
+                },
+            },
+        };
+        if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+        rel="stylesheet">
+    <style>
+        .material-symbols-outlined,
+        .material-symbols-rounded,
+        .material-symbols-sharp,
+        .material-icons {
+            display: inline-block;
+            width: 1em;
+            height: 1em;
+            line-height: 1 !important;
+            box-sizing: content-box;
+            overflow: hidden;
+            white-space: nowrap;
+            direction: ltr;
+            vertical-align: middle;
+        }
+
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+
+<body class="bg-surface text-on-surface font-body antialiased">
+    <div class="min-h-[884px] flex flex-col bg-surface" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+        <!-- 1. Top Sticky Header with Warm Amber Offline Banner -->
+        <header class="sticky top-0 z-30 bg-surface-card border-b border-border-subtle">
+            <!-- Offline Sticky Banner -->
+            <div role="status" class="bg-offline-surface text-on-offline-surface border-b border-warning-border">
+                <div class="max-w-5xl mx-auto px-lg py-sm flex items-center gap-sm">
+                    <span class="material-symbols-outlined text-title-sm text-on-offline-surface shrink-0"
+                        aria-hidden="true">wifi_off</span>
+                    <p data-design-text-token="label-sm"
+                        class="font-label text-label-sm text-on-offline-surface tabular-nums">
+                        أنت غير متصل بالإنترنت — يتم عرض آخر نسخة محفوظة (اليوم 04:45 م)
+                    </p>
+                </div>
+            </div>
+
+            <div class="max-w-5xl mx-auto px-lg py-md flex flex-col gap-sm">
+                <div class="flex flex-wrap items-center justify-between gap-sm">
+                    <div class="flex items-center gap-sm">
+                        <span class="inline-block w-2.5 h-2.5 rounded-full bg-text-tertiary shrink-0"
+                            aria-hidden="true"></span>
+                        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">
+                            أخبار السودان اللحظية
+                        </h1>
+                    </div>
+
+                    <div
+                        class="inline-flex items-center gap-xs px-sm py-xs rounded-full bg-surface-muted border border-border-subtle">
+                        <span class="material-symbols-outlined text-label-sm text-text-secondary"
+                            aria-hidden="true">offline_pin</span>
+                        <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">
+                            وضع عدم الاتصال
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Disabled Search Bar with Lock/Offline Icon -->
+                <form data-component-id="searchbar-standard" data-component-type="searchbar"
+                    data-component-variant="standard" role="search" class="relative flex items-center w-full opacity-75"
+                    onsubmit="return false;">
+                    <span
+                        class="material-symbols-outlined text-text-tertiary text-headline-md absolute right-md pointer-events-none"
+                        aria-hidden="true">search_off</span>
+                    <input id="offline-search-input" type="search" disabled
+                        aria-label="البحث غير متاح بدون اتصال بالإنترنت"
+                        placeholder="البحث المباشر غير متاح بدون اتصال..."
+                        class="w-full bg-surface-muted text-text-tertiary placeholder:text-text-tertiary font-body text-body-md border border-border-subtle rounded pr-10 pl-10 py-sm cursor-not-allowed">
+                    <span
+                        class="material-symbols-outlined text-text-tertiary text-title-sm absolute left-md pointer-events-none"
+                        aria-hidden="true">lock</span>
+                </form>
+            </div>
+
+            <!-- Filter Bar (Local Cached Filtering) -->
+            <nav aria-label="تصفية الأخبار المحفوظة" class="border-t border-border-subtle bg-surface-card">
+                <div class="max-w-5xl mx-auto px-lg py-sm flex items-center justify-between gap-sm">
+                    <div class="flex items-center gap-sm overflow-x-auto no-scrollbar py-xs" role="tablist">
+                        <button data-component-id="chip-filter-active" data-component-type="chip"
+                            data-component-variant="filter" data-category="all" type="button" aria-pressed="true"
+                            class="cached-pill inline-flex items-center justify-center px-md py-xs rounded-full bg-primary text-on-primary border border-primary whitespace-nowrap shrink-0">
+                            <span data-design-text-token="label-md" class="font-label text-label-md">الكل</span>
+                        </button>
+                        <button data-component-id="chip-filter-default" data-component-type="chip"
+                            data-component-variant="filter" data-category="politics" type="button" aria-pressed="false"
+                            class="cached-pill inline-flex items-center justify-center px-md py-xs rounded-full bg-surface-card text-text-secondary border border-border-subtle hover:bg-surface-muted whitespace-nowrap shrink-0">
+                            <span data-design-text-token="label-md" class="font-label text-label-md">سياسي</span>
+                        </button>
+                        <button data-component-id="chip-filter-default" data-component-type="chip"
+                            data-component-variant="filter" data-category="humanitarian" type="button"
+                            aria-pressed="false"
+                            class="cached-pill inline-flex items-center justify-center px-md py-xs rounded-full bg-surface-card text-text-secondary border border-border-subtle hover:bg-surface-muted whitespace-nowrap shrink-0">
+                            <span data-design-text-token="label-md" class="font-label text-label-md">إنساني</span>
+                        </button>
+                        <button data-component-id="chip-filter-default" data-component-type="chip"
+                            data-component-variant="filter" data-category="economy" type="button" aria-pressed="false"
+                            class="cached-pill inline-flex items-center justify-center px-md py-xs rounded-full bg-surface-card text-text-secondary border border-border-subtle hover:bg-surface-muted whitespace-nowrap shrink-0">
+                            <span data-design-text-token="label-md" class="font-label text-label-md">اقتصادي</span>
+                        </button>
+                        <button data-component-id="chip-filter-default" data-component-type="chip"
+                            data-component-variant="filter" data-category="sports" type="button" aria-pressed="false"
+                            class="cached-pill inline-flex items-center justify-center px-md py-xs rounded-full bg-surface-card text-text-secondary border border-border-subtle hover:bg-surface-muted whitespace-nowrap shrink-0">
+                            <span data-design-text-token="label-md" class="font-label text-label-md">رياضي</span>
+                        </button>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <!-- Main Content: Cached News Feed -->
+        <main class="flex-1 w-full max-w-3xl mx-auto px-lg py-lg flex flex-col gap-md">
+
+            <div class="flex items-center justify-between border-b border-border-subtle pb-sm">
+                <h2 data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">
+                    الأخبار المحفوظة للقراءة دون اتصال
+                </h2>
+                <span id="cached-count" data-design-text-token="label-sm"
+                    class="font-label text-label-sm text-text-tertiary tabular-nums">
+                    ٤ أخبار محفوظة
+                </span>
+            </div>
+
+            <div class="flex flex-col gap-md">
+
+                <!-- Cached Card 1 -->
+                <article data-category="humanitarian" data-component-id="card-outlined" data-component-type="card"
+                    data-component-variant="outlined"
+                    class="cached-card bg-surface-card border border-border-subtle rounded-lg p-lg flex flex-col gap-sm">
+                    <header class="flex items-center justify-between gap-sm">
+                        <div class="flex items-center gap-xs">
+                            <span
+                                class="inline-flex items-center justify-center w-7 h-7 rounded bg-surface-muted text-text-secondary border border-border-subtle shrink-0"
+                                aria-hidden="true">
+                                <span class="material-symbols-outlined text-label-md">newspaper</span>
+                            </span>
+                            <span data-component-id="chip-source-verified" data-component-type="chip"
+                                data-component-variant="assist"
+                                class="inline-flex items-center gap-xs px-sm py-xs rounded-sm bg-primary-container text-on-primary-container whitespace-nowrap">
+                                <span class="material-symbols-outlined text-label-sm"
+                                    style="font-variation-settings: &#39;FILL&#39; 1;"
+                                    aria-hidden="true">verified</span>
+                                <span data-design-text-token="label-sm" class="font-label text-label-sm">سودان
+                                    تربيون</span>
+                            </span>
+                        </div>
+
+                        <span
+                            class="inline-flex items-center gap-xs px-sm py-xs rounded-sm bg-surface-muted text-text-secondary border border-border-subtle whitespace-nowrap">
+                            <span class="material-symbols-outlined text-label-sm" aria-hidden="true">offline_pin</span>
+                            <span data-design-text-token="label-sm" class="font-label text-label-sm">محفوظ محلياً</span>
+                        </span>
+                    </header>
+
+                    <h3 data-design-text-token="headline-md"
+                        class="font-headline text-headline-md text-on-surface text-balance">
+                        اجتماع طارئ في بورتسودان لتنسيق تدفق القوافل الإنسانية عبر معبر أدري الحدودي
+                    </h3>
+
+                    <p data-design-text-token="body-md"
+                        class="font-body text-body-md text-text-secondary line-clamp-2 text-pretty">
+                        بحثت مفوضية العون الإنساني مع وكالات الأمم المتحدة آليات تسريع وصول الإمدادات الطبية والغذائية
+                        إلى ولايات دارفور وكردفان قبل ذروة موسم الأمطار.
+                    </p>
+
+                    <footer class="flex items-center justify-between gap-sm pt-sm border-t border-border-subtle">
+                        <span data-design-text-token="label-sm"
+                            class="font-label text-label-sm text-text-tertiary tabular-nums">
+                            حُفظ اليوم 04:45 م • +3 مصادر
+                        </span>
+                        <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-tertiary">
+                            الرابط يتطلب اتصالاً
+                        </span>
+                    </footer>
+                </article>
+
+                <!-- Cached Card 2 -->
+                <article data-category="politics" data-component-id="card-outlined" data-component-type="card"
+                    data-component-variant="outlined"
+                    class="cached-card bg-surface-card border border-border-subtle rounded-lg p-lg flex flex-col gap-sm">
+                    <header class="flex items-center justify-between gap-sm">
+                        <div class="flex items-center gap-xs">
+                            <span
+                                class="inline-flex items-center justify-center w-7 h-7 rounded bg-surface-muted text-text-secondary border border-border-subtle shrink-0"
+                                aria-hidden="true">
+                                <span class="material-symbols-outlined text-label-md">campaign</span>
+                            </span>
+                            <span data-component-id="chip-source-telegram" data-component-type="chip"
+                                data-component-variant="assist"
+                                class="inline-flex items-center gap-xs px-sm py-xs rounded-sm bg-warning-surface text-on-warning-surface border border-warning-border whitespace-nowrap">
+                                <span class="material-symbols-outlined text-label-sm" aria-hidden="true">warning</span>
+                                <span data-design-text-token="label-sm" class="font-label text-label-sm">قناة أخبار
+                                    الخرطوم</span>
+                            </span>
+                        </div>
+
+                        <span
+                            class="inline-flex items-center gap-xs px-sm py-xs rounded-sm bg-surface-muted text-text-secondary border border-border-subtle whitespace-nowrap">
+                            <span class="material-symbols-outlined text-label-sm" aria-hidden="true">offline_pin</span>
+                            <span data-design-text-token="label-sm" class="font-label text-label-sm">محفوظ محلياً</span>
+                        </span>
+                    </header>
+
+                    <h3 data-design-text-token="headline-md"
+                        class="font-headline text-headline-md text-on-surface text-balance">
+                        شهود عيان يبلغون عن تحركات ميدانية متقطعة في المحور الشرقي لولاية الجزيرة
+                    </h3>
+
+                    <p data-design-text-token="body-md"
+                        class="font-body text-body-md text-text-secondary line-clamp-2 text-pretty">
+                        أفادت مصادر محلية على منصات التواصل بعودة الهدوء الحذر إلى عدة قرى شرق مدني وسط انقطاع متكرر في
+                        شبكات الاتصال الأرضية والمحمولة.
+                    </p>
+
+                    <footer class="flex items-center justify-between gap-sm pt-sm border-t border-border-subtle">
+                        <span data-design-text-token="label-sm"
+                            class="font-label text-label-sm text-text-tertiary tabular-nums">
+                            حُفظ اليوم 04:45 م • +2 مصادر
+                        </span>
+                        <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-tertiary">
+                            الرابط يتطلب اتصالاً
+                        </span>
+                    </footer>
+                </article>
+
+                <!-- Cached Card 3 -->
+                <article data-category="economy" data-component-id="card-outlined" data-component-type="card"
+                    data-component-variant="outlined"
+                    class="cached-card bg-surface-card border border-border-subtle rounded-lg p-lg flex flex-col gap-sm">
+                    <header class="flex items-center justify-between gap-sm">
+                        <div class="flex items-center gap-xs">
+                            <span
+                                class="inline-flex items-center justify-center w-7 h-7 rounded bg-surface-muted text-text-secondary border border-border-subtle shrink-0"
+                                aria-hidden="true">
+                                <span class="material-symbols-outlined text-label-md">article</span>
+                            </span>
+                            <span data-component-id="chip-source-verified" data-component-type="chip"
+                                data-component-variant="assist"
+                                class="inline-flex items-center gap-xs px-sm py-xs rounded-sm bg-primary-container text-on-primary-container whitespace-nowrap">
+                                <span class="material-symbols-outlined text-label-sm"
+                                    style="font-variation-settings: &#39;FILL&#39; 1;"
+                                    aria-hidden="true">verified</span>
+                                <span data-design-text-token="label-sm" class="font-label text-label-sm">رويترز
+                                    عربي</span>
+                            </span>
+                        </div>
+
+                        <span
+                            class="inline-flex items-center gap-xs px-sm py-xs rounded-sm bg-surface-muted text-text-secondary border border-border-subtle whitespace-nowrap">
+                            <span class="material-symbols-outlined text-label-sm" aria-hidden="true">offline_pin</span>
+                            <span data-design-text-token="label-sm" class="font-label text-label-sm">محفوظ محلياً</span>
+                        </span>
+                    </header>
+
+                    <h3 data-design-text-token="headline-md"
+                        class="font-headline text-headline-md text-on-surface text-balance">
+                        توقعات بارتفاع إنتاج الذرة والسمسم في القضارف مع تحسن هطول الأمطار الموسمية
+                    </h3>
+
+                    <p data-design-text-token="body-md"
+                        class="font-body text-body-md text-text-secondary line-clamp-2 text-pretty">
+                        أشار مزارعون وخبراء اقتصاديون إلى أن المساحات المزروعة هذا الموسم قد تسهم في تخفيف حدة فجوة
+                        الغذاء إذا تم تأمين سلاسل النقل والتمويل الزراعي.
+                    </p>
+
+                    <footer class="flex items-center justify-between gap-sm pt-sm border-t border-border-subtle">
+                        <span data-design-text-token="label-sm"
+                            class="font-label text-label-sm text-text-tertiary tabular-nums">
+                            حُفظ اليوم 04:45 م • +4 مصادر
+                        </span>
+                        <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-tertiary">
+                            الرابط يتطلب اتصالاً
+                        </span>
+                    </footer>
+                </article>
+
+                <!-- Cached Card 4 -->
+                <article data-category="sports" data-component-id="card-outlined" data-component-type="card"
+                    data-component-variant="outlined"
+                    class="cached-card bg-surface-card border border-border-subtle rounded-lg p-lg flex flex-col gap-sm">
+                    <header class="flex items-center justify-between gap-sm">
+                        <div class="flex items-center gap-xs">
+                            <span
+                                class="inline-flex items-center justify-center w-7 h-7 rounded bg-surface-muted text-text-secondary border border-border-subtle shrink-0"
+                                aria-hidden="true">
+                                <span class="material-symbols-outlined text-label-md">sports_soccer</span>
+                            </span>
+                            <span data-component-id="chip-source-verified" data-component-type="chip"
+                                data-component-variant="assist"
+                                class="inline-flex items-center gap-xs px-sm py-xs rounded-sm bg-primary-container text-on-primary-container whitespace-nowrap">
+                                <span class="material-symbols-outlined text-label-sm"
+                                    style="font-variation-settings: &#39;FILL&#39; 1;"
+                                    aria-hidden="true">verified</span>
+                                <span data-design-text-token="label-sm" class="font-label text-label-sm">الصدى
+                                    الرياضي</span>
+                            </span>
+                        </div>
+
+                        <span
+                            class="inline-flex items-center gap-xs px-sm py-xs rounded-sm bg-surface-muted text-text-secondary border border-border-subtle whitespace-nowrap">
+                            <span class="material-symbols-outlined text-label-sm" aria-hidden="true">offline_pin</span>
+                            <span data-design-text-token="label-sm" class="font-label text-label-sm">محفوظ محلياً</span>
+                        </span>
+                    </header>
+
+                    <h3 data-design-text-token="headline-md"
+                        class="font-headline text-headline-md text-on-surface text-balance">
+                        المنتخب السوداني يختتم معسكره الإعدادي قبل المواجهة الحاسمة في التصفيات القارية
+                    </h3>
+
+                    <p data-design-text-token="body-md"
+                        class="font-body text-body-md text-text-secondary line-clamp-2 text-pretty">
+                        أدى صقور الجديان حصتهم التدريبية الأخيرة بصفوف مكتملة وسط تفاؤل الجهاز الفني بتحقيق نتيجة
+                        إيجابية تعزز حظوظ التأهل.
+                    </p>
+
+                    <footer class="flex items-center justify-between gap-sm pt-sm border-t border-border-subtle">
+                        <span data-design-text-token="label-sm"
+                            class="font-label text-label-sm text-text-tertiary tabular-nums">
+                            حُفظ اليوم 04:45 م • +3 مصادر
+                        </span>
+                        <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-tertiary">
+                            الرابط يتطلب اتصالاً
+                        </span>
+                    </footer>
+                </article>
+
+            </div>
+
+        </main>
+
+        <!-- Bottom Minimal Footer -->
+        <footer class="bg-surface-card border-t border-border-subtle mt-auto">
+            <div class="max-w-5xl mx-auto px-lg py-md flex flex-wrap items-center justify-between gap-sm">
+                <a href="../about/AboutAndCopyright.html"
+                    class="font-label text-label-sm text-text-secondary hover:text-primary hover:underline">
+                    <span data-design-text-token="label-sm">عن المنصة وحقوق النشر</span>
+                </a>
+
+                <div
+                    class="inline-flex items-center gap-xs text-on-offline-surface bg-offline-surface px-sm py-xs rounded-sm border border-warning-border">
+                    <span class="material-symbols-outlined text-label-sm" aria-hidden="true">cloud_off</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">غير متصل • وضع القراءة
+                        المحفوظة</span>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+    <script>
+        (function () {
+            const pills = document.querySelectorAll('.cached-pill');
+            const cards = document.querySelectorAll('.cached-card');
+            const countEl = document.getElementById('cached-count');
+
+            pills.forEach((pill) => {
+                pill.addEventListener('click', () => {
+                    const cat = pill.getAttribute('data-category');
+                    pills.forEach((p) => {
+                        const active = p === pill;
+                        p.setAttribute('aria-pressed', String(active));
+                        if (active) {
+                            p.classList.remove('bg-surface-card', 'text-text-secondary', 'border-border-subtle', 'hover:bg-surface-muted');
+                            p.classList.add('bg-primary', 'text-on-primary', 'border-primary');
+                        } else {
+                            p.classList.remove('bg-primary', 'text-on-primary', 'border-primary');
+                            p.classList.add('bg-surface-card', 'text-text-secondary', 'border-border-subtle', 'hover:bg-surface-muted');
+                        }
+                    });
+
+                    let visible = 0;
+                    cards.forEach((card) => {
+                        if (cat === 'all' || card.getAttribute('data-category') === cat) {
+                            card.classList.remove('hidden');
+                            visible++;
+                        } else {
+                            card.classList.add('hidden');
+                        }
+                    });
+                    countEl.textContent = visible + ' أخبار محفوظة';
+                });
+            });
+        })();
+    </script>
+
+
+</body>
+
+</html>
