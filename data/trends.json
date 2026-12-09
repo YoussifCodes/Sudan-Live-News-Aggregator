@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796790668071,
+  "generatedAt": 1796841437088,
   "trends": [
     {
       "rank": 1,
@@ -18,12 +18,12 @@
     },
     {
       "rank": 4,
-      "query": "war",
+      "query": "sudanese",
       "platform": "Sudan Live"
     },
     {
       "rank": 5,
-      "query": "sudanese",
+      "query": "emergency",
       "platform": "Sudan Live"
     }
   ]
