@@ -1,29 +1,29 @@
 {
-  "generatedAt": 1796841437088,
+  "generatedAt": 1796889635572,
   "trends": [
     {
       "rank": 1,
-      "query": "blue nile",
-      "platform": "Sudan Live"
-    },
-    {
-      "rank": 2,
-      "query": "sudan war",
-      "platform": "Sudan Live"
-    },
-    {
-      "rank": 3,
       "query": "sudan",
       "platform": "Sudan Live"
     },
     {
+      "rank": 2,
+      "query": "وزير",
+      "platform": "Sudan Live"
+    },
+    {
+      "rank": 3,
+      "query": "secretary",
+      "platform": "Sudan Live"
+    },
+    {
       "rank": 4,
-      "query": "sudanese",
+      "query": "state",
       "platform": "Sudan Live"
     },
     {
       "rank": 5,
-      "query": "emergency",
+      "query": "sudanese",
       "platform": "Sudan Live"
     }
   ]
