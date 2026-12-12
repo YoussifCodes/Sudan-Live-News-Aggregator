@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797010000524,
+  "generatedAt": 1797065723740,
   "trends": [
     {
       "rank": 1,
@@ -8,22 +8,22 @@
     },
     {
       "rank": 2,
-      "query": "السودان",
-      "platform": "Sudan Live"
-    },
-    {
-      "rank": 3,
-      "query": "والي",
-      "platform": "Sudan Live"
-    },
-    {
-      "rank": 4,
       "query": "voice",
       "platform": "Sudan Live"
     },
     {
-      "rank": 5,
+      "rank": 3,
       "query": "war",
+      "platform": "Sudan Live"
+    },
+    {
+      "rank": 4,
+      "query": "sudanese",
+      "platform": "Sudan Live"
+    },
+    {
+      "rank": 5,
+      "query": "warns",
       "platform": "Sudan Live"
     }
   ]
