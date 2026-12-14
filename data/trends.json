@@ -1,24 +1,29 @@
 {
-  "generatedAt": 1797225125413,
+  "generatedAt": 1797289488838,
   "trends": [
     {
       "rank": 1,
-      "query": "sudan",
+      "query": "marks years",
       "platform": "Sudan Live"
     },
     {
       "rank": 2,
-      "query": "sudanese",
+      "query": "sudan",
       "platform": "Sudan Live"
     },
     {
       "rank": 3,
-      "query": "voice",
+      "query": "dabanga",
       "platform": "Sudan Live"
     },
     {
       "rank": 4,
-      "query": "war",
+      "query": "sudanese",
+      "platform": "Sudan Live"
+    },
+    {
+      "rank": 5,
+      "query": "doctors",
       "platform": "Sudan Live"
     }
   ]
