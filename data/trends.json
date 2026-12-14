@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797170454469,
+  "generatedAt": 1797225125413,
   "trends": [
     {
       "rank": 1,
@@ -8,17 +8,17 @@
     },
     {
       "rank": 2,
-      "query": "war",
-      "platform": "Sudan Live"
-    },
-    {
-      "rank": 3,
       "query": "sudanese",
       "platform": "Sudan Live"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "query": "voice",
+      "platform": "Sudan Live"
+    },
+    {
+      "rank": 4,
+      "query": "war",
       "platform": "Sudan Live"
     }
   ]

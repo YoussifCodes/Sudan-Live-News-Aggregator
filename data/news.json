@@ -1,20 +1,8 @@
 {
-  "generatedAt": 1797170454371,
+  "generatedAt": 1797225125410,
   "feedsOk": 5,
   "feedsTotal": 5,
   "items": [
-    {
-      "id": "الجزيرة-0-1797165475000",
-      "title": "How war is reshaping business, trade and the economy in Sudan",
-      "summary": "Companies in Sudan are struggling to do business in a country divided by war.",
-      "url": "https://www.aljazeera.com/economy/2026/12/13/how-war-is-reshaping-business-trade-and-the-economy-in-sudan?traffic_source=rss",
-      "publishedAt": 1797165475000,
-      "source": "الجزيرة",
-      "sourceType": "verified",
-      "category": "economy",
-      "mergedCount": 1,
-      "channelType": "news"
-    },
     {
       "id": "دبنجا-0-1797160967000",
       "title": "UN Security Council extends Sudan sanctions regime for two months",
@@ -34,18 +22,6 @@
       "url": "https://www.dabangasudan.org/en/all-news/article/sudanese-doctors-warn-of-lung-tumours-among-traditional-gold-miners",
       "publishedAt": 1797154658000,
       "source": "دبنجا",
-      "sourceType": "verified",
-      "category": "politics",
-      "mergedCount": 1,
-      "channelType": "news"
-    },
-    {
-      "id": "الجزيرة-1-1797153757000",
-      "title": "Photos: Drought and war leave Darfur struggling for survival",
-      "summary": "In western region of Sudan, millions of people are forced into camps to escape hunger and relentless violence.",
-      "url": "https://www.aljazeera.com/gallery/2026/12/13/photos-drought-and-war-leave-darfur-struggling-for-survival?traffic_source=rss",
-      "publishedAt": 1797153757000,
-      "source": "الجزيرة",
       "sourceType": "verified",
       "category": "politics",
       "mergedCount": 1,
