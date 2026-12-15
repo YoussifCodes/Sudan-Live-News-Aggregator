@@ -1,10 +1,46 @@
 {
-  "generatedAt": 1797289488835,
+  "generatedAt": 1797353722454,
   "feedsOk": 5,
   "feedsTotal": 5,
   "items": [
     {
-      "id": "دبنجا-0-1797250268000",
+      "id": "دبنجا-0-1797349494000",
+      "title": "At least 33 civilians killed in drone attacks and landmine explosions across West Kordofan and Blue Nile",
+      "summary": "At least 17 civilians have been killed in reported Sudanese Armed Forces drone attacks in... The post At least 33 civilians killed in drone attacks and landmine explosions across West Kordofan and Blue Nile appeared first on Dabanga Radio TV Online .",
+      "url": "https://www.dabangasudan.org/en/all-news/article/at-least-33-civilians-killed-in-drone-attacks-and-landmine-explosions-across-west-kordofan-and-blue-nile",
+      "publishedAt": 1797349494000,
+      "source": "دبنجا",
+      "sourceType": "verified",
+      "category": "politics",
+      "mergedCount": 1,
+      "channelType": "news"
+    },
+    {
+      "id": "دبنجا-1-1797346825000",
+      "title": "Eight countries warn against military escalation on Sudan’s eastern borders",
+      "summary": "Egypt and seven other countries have warned against further military escalation in Sudan, expressing concern... The post Eight countries warn against military escalation on Sudan’s eastern borders appeared first on Dabanga Radio TV Online .",
+      "url": "https://www.dabangasudan.org/en/all-news/article/eight-countries-warn-against-military-escalation-on-sudans-eastern-borders",
+      "publishedAt": 1797346825000,
+      "source": "دبنجا",
+      "sourceType": "verified",
+      "category": "politics",
+      "mergedCount": 1,
+      "channelType": "news"
+    },
+    {
+      "id": "دبنجا-2-1797338449000",
+      "title": "Arman: Humanitarian aid must come before politics as Kigali meetings overlook Sudan’s crisis",
+      "summary": "By Suleiman Siri for Radio Dabanga Yasir Arman has criticised the upcoming Quintet meetings in... The post Arman: Humanitarian aid must come before politics as Kigali meetings overlook Sudan’s crisis appeared first on Dabanga Radio TV Online .",
+      "url": "https://www.dabangasudan.org/en/all-news/article/arman-humanitarian-aid-must-come-before-politics-as-kigali-meetings-overlook-sudans-crisis",
+      "publishedAt": 1797338449000,
+      "source": "دبنجا",
+      "sourceType": "verified",
+      "category": "humanitarian",
+      "mergedCount": 1,
+      "channelType": "news"
+    },
+    {
+      "id": "دبنجا-3-1797250268000",
       "title": "Eastern Sudan tribal leaders urge calm as tensions rise",
       "summary": "Tribal leaders in eastern Sudan have urged their supporters to avoid escalating tensions, accusing social... The post Eastern Sudan tribal leaders urge calm as tensions rise appeared first on Dabanga Radio TV Online .",
       "url": "https://www.dabangasudan.org/en/all-news/article/eastern-sudan-tribal-leaders-urge-calm-as-tensions-rise",
@@ -16,7 +52,7 @@
       "channelType": "news"
     },
     {
-      "id": "دبنجا-1-1797248917000",
+      "id": "دبنجا-4-1797248917000",
       "title": "Dabanga puts Sudan’s collapsing health system and doctors’ concerns in focus",
       "summary": "The Sudan Doctors Syndicate and Sudan Doctors Network have highlighted Radio Dabanga’s coverage of Sudan’s... The post Dabanga puts Sudan’s collapsing health system and doctors’ concerns in focus appeared first on Dabanga Radio TV Online .",
       "url": "https://www.dabangasudan.org/en/all-news/article/dabanga-puts-sudans-collapsing-health-system-and-doctors-concerns-in-focus",
@@ -28,7 +64,7 @@
       "channelType": "news"
     },
     {
-      "id": "دبنجا-2-1797248541000",
+      "id": "دبنجا-5-1797248541000",
       "title": "Sudanese Teachers Committee and El Gezira farmers ‘praise Dabanga’s role’ as radio marks 18 years",
       "summary": "The Sudanese Teachers Committee and the Alliance of El Gezira Farmers and Transporters have praised... The post Sudanese Teachers Committee and El Gezira farmers ‘praise Dabanga’s role’ as radio marks 18 years appeared first on Dabanga Radio TV Online .",
       "url": "https://www.dabangasudan.org/en/all-news/article/sudanese-teachers-committee-and-el-gezira-farmers-praise-dabangas-role-as-radio-marks-18-years",
@@ -40,7 +76,7 @@
       "channelType": "news"
     },
     {
-      "id": "دبنجا-3-1797160967000",
+      "id": "دبنجا-6-1797160967000",
       "title": "UN Security Council extends Sudan sanctions regime for two months",
       "summary": "The UN Security Council has unanimously extended sanctions on Sudan for another two months, retaining... The post UN Security Council extends Sudan sanctions regime for two months appeared first on Dabanga Radio TV Online .",
       "url": "https://www.dabangasudan.org/en/all-news/article/un-security-council-extends-sudan-sanctions-regime-for-two-months",
@@ -52,7 +88,7 @@
       "channelType": "news"
     },
     {
-      "id": "دبنجا-4-1797154658000",
+      "id": "دبنجا-7-1797154658000",
       "title": "Sudanese doctors warn of lung tumours among traditional gold miners",
       "summary": "The Sudan Doctors Network has raised concerns over reported cases of lung tumours among traditional... The post Sudanese doctors warn of lung tumours among traditional gold miners appeared first on Dabanga Radio TV Online .",
       "url": "https://www.dabangasudan.org/en/all-news/article/sudanese-doctors-warn-of-lung-tumours-among-traditional-gold-miners",
@@ -112,7 +148,7 @@
       "channelType": "news"
     },
     {
-      "id": "دبنجا-5-1796988914000",
+      "id": "دبنجا-8-1796988914000",
       "title": "Dabanga marks 18 years of giving Sudan’s marginalised a voice",
       "summary": "Dabanga has marked 18 years of continuous broadcasting, with former government officials, journalists and displaced... The post Dabanga marks 18 years of giving Sudan’s marginalised a voice appeared first on Dabanga Radio TV Online .",
       "url": "https://www.dabangasudan.org/en/all-news/article/dabanga-marks-18-years-of-giving-sudans-marginalised-a-voice",
@@ -136,7 +172,7 @@
       "channelType": "news"
     },
     {
-      "id": "دبنجا-6-1796910211000",
+      "id": "دبنجا-9-1796910211000",
       "title": "Rubio calls for 90-day humanitarian ceasefire in Sudan",
       "summary": "US Secretary of State Marco Rubio has called for a 90-day humanitarian ceasefire in Sudan,... The post Rubio calls for 90-day humanitarian ceasefire in Sudan appeared first on Dabanga Radio TV Online .",
       "url": "https://www.dabangasudan.org/en/all-news/article/rubio-calls-for-90-day-humanitarian-ceasefire-in-sudan",
@@ -148,7 +184,7 @@
       "channelType": "news"
     },
     {
-      "id": "دبنجا-7-1796905813000",
+      "id": "دبنجا-10-1796905813000",
       "title": "Centre for Information Resilience: ‘Sudan’s warring parties using starvation as a weapon of war’",
       "summary": "The UK-based investigative non-profit Centre for Information Resilience (CIR) published a report today warning that... The post Centre for Information Resilience: ‘Sudan’s warring parties using starvation as a weapon of war’ appeared first on Dabanga Radio TV Online .",
       "url": "https://www.dabangasudan.org/en/all-news/article/centre-for-information-resilience-sudans-warring-parties-using-starvation-as-a-weapon-of-war",
@@ -168,30 +204,6 @@
       "source": "النيلين",
       "sourceType": "verified",
       "category": "politics",
-      "mergedCount": 1,
-      "channelType": "news"
-    },
-    {
-      "id": "دبنجا-8-1796857800000",
-      "title": "Human Rights Day 2026: ‘Making Humanity Together’ in Sudan and beyond",
-      "summary": "By Iman Ibrahim On 10 December 2026, as the world marks Human Rights Day, in... The post Human Rights Day 2026: ‘Making Humanity Together’ in Sudan and beyond appeared first on Dabanga Radio TV Online .",
-      "url": "https://www.dabangasudan.org/en/all-news/article/human-rights-day-2026-making-humanity-together-in-sudan-and-beyond",
-      "publishedAt": 1796857800000,
-      "source": "دبنجا",
-      "sourceType": "verified",
-      "category": "politics",
-      "mergedCount": 1,
-      "channelType": "news"
-    },
-    {
-      "id": "دبنجا-9-1796826486000",
-      "title": "Sudanese refugees demand protection after family attacked in Uganda camp",
-      "summary": "The Leadership Office of the Sudanese Refugee Community in Uganda’s Kiryandongo camp has called on... The post Sudanese refugees demand protection after family attacked in Uganda camp appeared first on Dabanga Radio TV Online .",
-      "url": "https://www.dabangasudan.org/en/all-news/article/sudanese-refugees-demand-protection-after-family-attacked-in-uganda-camp",
-      "publishedAt": 1796826486000,
-      "source": "دبنجا",
-      "sourceType": "verified",
-      "category": "humanitarian",
       "mergedCount": 1,
       "channelType": "news"
     }
