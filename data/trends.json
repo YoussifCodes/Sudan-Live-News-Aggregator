@@ -1,4 +1,30 @@
 {
-  "generatedAt": 1797407430817,
-  "trends": []
+  "generatedAt": 1797446061991,
+  "trends": [
+    {
+      "rank": 1,
+      "query": "marks years",
+      "platform": "Sudan Live"
+    },
+    {
+      "rank": 2,
+      "query": "sudan",
+      "platform": "Sudan Live"
+    },
+    {
+      "rank": 3,
+      "query": "dabanga",
+      "platform": "Sudan Live"
+    },
+    {
+      "rank": 4,
+      "query": "warn",
+      "platform": "Sudan Live"
+    },
+    {
+      "rank": 5,
+      "query": "eastern",
+      "platform": "Sudan Live"
+    }
+  ]
 }
