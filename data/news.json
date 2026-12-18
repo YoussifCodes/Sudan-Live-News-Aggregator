@@ -1,8 +1,20 @@
 {
-  "generatedAt": 1797621859267,
+  "generatedAt": 1797634655803,
   "feedsOk": 5,
   "feedsTotal": 5,
   "items": [
+    {
+      "id": "الجزيرة-0-1797626858000",
+      "title": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
+      "summary": "Chad on &#039;the front line of the world&#039;s largest displacement crisis&#039;, UN Refugee Agency official warns.",
+      "url": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss",
+      "publishedAt": 1797626858000,
+      "source": "الجزيرة",
+      "sourceType": "verified",
+      "category": "politics",
+      "mergedCount": 1,
+      "channelType": "news"
+    },
     {
       "id": "النيلين-0-1797619356000",
       "title": "وزارة التعليم &#8211; الخرطوم تلغي عطلة الفترة الأولى وتعدّل التقويم الدراسي 2026 &#8211; 2027",
