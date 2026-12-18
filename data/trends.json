@@ -1,4 +1,30 @@
 {
-  "generatedAt": 1797547116054,
-  "trends": []
+  "generatedAt": 1797558797032,
+  "trends": [
+    {
+      "rank": 1,
+      "query": "west kordofan",
+      "platform": "Sudan Live"
+    },
+    {
+      "rank": 2,
+      "query": "drone attacks",
+      "platform": "Sudan Live"
+    },
+    {
+      "rank": 3,
+      "query": "sudan",
+      "platform": "Sudan Live"
+    },
+    {
+      "rank": 4,
+      "query": "drone",
+      "platform": "Sudan Live"
+    },
+    {
+      "rank": 5,
+      "query": "saf",
+      "platform": "Sudan Live"
+    }
+  ]
 }
