@@ -1,10 +1,22 @@
 {
-  "generatedAt": 1797780580901,
+  "generatedAt": 1797794968520,
   "feedsOk": 5,
   "feedsTotal": 5,
   "items": [
     {
-      "id": "دبنجا-0-1797777698000",
+      "id": "دبنجا-0-1797780300000",
+      "title": "Sudan war: More civilians die in Darfur drone strikes, UN raises alarm",
+      "summary": "The UN humanitarian office has voiced grave concern over deadly drone strikes in Nyala, South... The post Sudan war: More civilians die in Darfur drone strikes, UN raises alarm appeared first on Dabanga Radio TV Online .",
+      "url": "https://www.dabangasudan.org/en/all-news/article/sudan-war-more-civilians-die-in-darfur-drone-strikes-un-raises-alarm",
+      "publishedAt": 1797780300000,
+      "source": "دبنجا",
+      "sourceType": "verified",
+      "category": "politics",
+      "mergedCount": 1,
+      "channelType": "news"
+    },
+    {
+      "id": "دبنجا-1-1797777698000",
       "title": "Sudanese listeners hail Radio Dabanga’s role as station marks 18 years on air",
       "summary": "Sudanese listeners have hailed Radio Dabanga as an essential source of news and information amid... The post Sudanese listeners hail Radio Dabanga’s role as station marks 18 years on air appeared first on Dabanga Radio TV Online .",
       "url": "https://www.dabangasudan.org/en/all-news/article/sudanese-listeners-hail-radio-dabangas-role-as-station-marks-18-years-on-air",
@@ -16,19 +28,43 @@
       "channelType": "news"
     },
     {
-      "id": "الجزيرة-0-1797769991000",
-      "title": "Drone attack in Sudan kills 13 civilians, rights group says",
-      "summary": "Emergency Lawyers blames Sudan’s army for deadly drone attack on displacement camp football field in Nyala.",
-      "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss",
-      "publishedAt": 1797769991000,
-      "source": "الجزيرة",
+      "id": "دبنجا-2-1797771720000",
+      "title": "Sudan displacement needs mount in Blue Nile state and eastern Chad",
+      "summary": "More than 5,500 people displaced from Kurmuk locality are living in camps in Blue Nile... The post Sudan displacement needs mount in Blue Nile state and eastern Chad appeared first on Dabanga Radio TV Online .",
+      "url": "https://www.dabangasudan.org/en/all-news/article/sudan-displacement-needs-mount-in-blue-nile-state-and-eastern-chad",
+      "publishedAt": 1797771720000,
+      "source": "دبنجا",
       "sourceType": "verified",
-      "category": "sports",
+      "category": "politics",
       "mergedCount": 1,
       "channelType": "news"
     },
     {
-      "id": "دبنجا-1-1797763740000",
+      "id": "دبنجا-3-1797770340000",
+      "title": "Hamdok warns of famine in Sudan and appeals for international help to save lives",
+      "summary": "Former prime minister Abdalla Hamdok says Sudan’s war, now entering its fourth year, has devastated... The post Hamdok warns of famine in Sudan and appeals for international help to save lives appeared first on Dabanga Radio TV Online .",
+      "url": "https://www.dabangasudan.org/en/all-news/article/hamdok-warns-of-famine-in-sudan-and-appeals-for-international-help-to-save-lives",
+      "publishedAt": 1797770340000,
+      "source": "دبنجا",
+      "sourceType": "verified",
+      "category": "politics",
+      "mergedCount": 1,
+      "channelType": "news"
+    },
+    {
+      "id": "دبنجا-4-1797766200000",
+      "title": "Emergency Lawyers: 51 held in Sudan prison on political charges for nearly three years",
+      "summary": "The Emergency Lawyers group says 51 people have been held in El Houtiya prison in... The post Emergency Lawyers: 51 held in Sudan prison on political charges for nearly three years appeared first on Dabanga Radio TV Online .",
+      "url": "https://www.dabangasudan.org/en/all-news/article/emergency-lawyers-51-held-in-sudan-prison-on-political-charges-for-nearly-three-years",
+      "publishedAt": 1797766200000,
+      "source": "دبنجا",
+      "sourceType": "verified",
+      "category": "politics",
+      "mergedCount": 1,
+      "channelType": "news"
+    },
+    {
+      "id": "دبنجا-5-1797763740000",
       "title": "Starlink now accounts for 30% of internet traffic in Sudan",
       "summary": "Data from Cloudflare Radar shows that Starlink accounted for 30% of internet traffic in Sudan... The post Starlink now accounts for 30% of internet traffic in Sudan appeared first on Dabanga Radio TV Online .",
       "url": "https://www.dabangasudan.org/en/all-news/article/starlink-now-accounts-for-30-of-internet-traffic-in-sudan",
@@ -36,6 +72,18 @@
       "source": "دبنجا",
       "sourceType": "verified",
       "category": "tech",
+      "mergedCount": 1,
+      "channelType": "news"
+    },
+    {
+      "id": "دبنجا-6-1797681300000",
+      "title": "International Migrants Day 2026: ‘Beyond the Journey’, how migration is reshaping Sudan and its people",
+      "summary": "By Iman Ibrahim On 18 December, International Migrants Day* turned attention to the lives people... The post International Migrants Day 2026: ‘Beyond the Journey’, how migration is reshaping Sudan and its people appeared first on Dabanga Radio TV Online .",
+      "url": "https://www.dabangasudan.org/en/all-news/article/international-migrants-day-2026-beyond-the-journey-how-migration-is-reshaping-sudan-and-its-people",
+      "publishedAt": 1797681300000,
+      "source": "دبنجا",
+      "sourceType": "verified",
+      "category": "politics",
       "mergedCount": 1,
       "channelType": "news"
     },
@@ -64,7 +112,7 @@
       "channelType": "news"
     },
     {
-      "id": "دبنجا-2-1797513066000",
+      "id": "دبنجا-7-1797513066000",
       "title": "‘SAF drone strikes kill 16 civilians in West Kordofan’",
       "summary": "At least 16 civilians have been killed in two reported Sudanese Armed Forces drone strikes... The post ‘SAF drone strikes kill 16 civilians in West Kordofan’ appeared first on Dabanga Radio TV Online .",
       "url": "https://www.dabangasudan.org/en/all-news/article/saf-drone-strikes-kill-16-civilians-in-west-kordofan",
@@ -76,7 +124,7 @@
       "channelType": "news"
     },
     {
-      "id": "دبنجا-3-1797512816000",
+      "id": "دبنجا-8-1797512816000",
       "title": "Kigali meeting agrees on humanitarian truce before Sudan political dialogue",
       "summary": "Sudanese political and civilian groups have agreed to pursue a humanitarian truce before launching an... The post Kigali meeting agrees on humanitarian truce before Sudan political dialogue appeared first on Dabanga Radio TV Online .",
       "url": "https://www.dabangasudan.org/en/all-news/article/kigali-meeting-agrees-on-humanitarian-truce-before-sudan-political-dialogue",
@@ -88,7 +136,7 @@
       "channelType": "news"
     },
     {
-      "id": "دبنجا-4-1797453063000",
+      "id": "دبنجا-9-1797453063000",
       "title": "Drone attacks on El Gedaref target SAF HQ and kills intelligence officer",
       "summary": "A military intelligence non-commissioned officer was killed and others injured when drones targeted the Sudanese... The post Drone attacks on El Gedaref target SAF HQ and kills intelligence officer appeared first on Dabanga Radio TV Online .",
       "url": "https://www.dabangasudan.org/en/all-news/article/drone-attacks-on-el-gedaref-target-saf-hq-and-kills-intelligence-officer",
@@ -124,7 +172,7 @@
       "channelType": "news"
     },
     {
-      "id": "دبنجا-5-1797349494000",
+      "id": "دبنجا-10-1797349494000",
       "title": "At least 33 civilians killed in drone attacks and landmine explosions across West Kordofan and Blue Nile",
       "summary": "At least 17 civilians have been killed in reported Sudanese Armed Forces drone attacks in... The post At least 33 civilians killed in drone attacks and landmine explosions across West Kordofan and Blue Nile appeared first on Dabanga Radio TV Online .",
       "url": "https://www.dabangasudan.org/en/all-news/article/at-least-33-civilians-killed-in-drone-attacks-and-landmine-explosions-across-west-kordofan-and-blue-nile",
@@ -136,7 +184,7 @@
       "channelType": "news"
     },
     {
-      "id": "دبنجا-6-1797346825000",
+      "id": "دبنجا-11-1797346825000",
       "title": "Eight countries warn against military escalation on Sudan’s eastern borders",
       "summary": "Egypt and seven other countries have warned against further military escalation in Sudan, expressing concern... The post Eight countries warn against military escalation on Sudan’s eastern borders appeared first on Dabanga Radio TV Online .",
       "url": "https://www.dabangasudan.org/en/all-news/article/eight-countries-warn-against-military-escalation-on-sudans-eastern-borders",
@@ -144,54 +192,6 @@
       "source": "دبنجا",
       "sourceType": "verified",
       "category": "politics",
-      "mergedCount": 1,
-      "channelType": "news"
-    },
-    {
-      "id": "دبنجا-7-1797338449000",
-      "title": "Arman: Humanitarian aid must come before politics as Kigali meetings overlook Sudan’s crisis",
-      "summary": "By Suleiman Siri for Radio Dabanga Yasir Arman has criticised the upcoming Quintet meetings in... The post Arman: Humanitarian aid must come before politics as Kigali meetings overlook Sudan’s crisis appeared first on Dabanga Radio TV Online .",
-      "url": "https://www.dabangasudan.org/en/all-news/article/arman-humanitarian-aid-must-come-before-politics-as-kigali-meetings-overlook-sudans-crisis",
-      "publishedAt": 1797338449000,
-      "source": "دبنجا",
-      "sourceType": "verified",
-      "category": "humanitarian",
-      "mergedCount": 1,
-      "channelType": "news"
-    },
-    {
-      "id": "دبنجا-8-1797250268000",
-      "title": "Eastern Sudan tribal leaders urge calm as tensions rise",
-      "summary": "Tribal leaders in eastern Sudan have urged their supporters to avoid escalating tensions, accusing social... The post Eastern Sudan tribal leaders urge calm as tensions rise appeared first on Dabanga Radio TV Online .",
-      "url": "https://www.dabangasudan.org/en/all-news/article/eastern-sudan-tribal-leaders-urge-calm-as-tensions-rise",
-      "publishedAt": 1797250268000,
-      "source": "دبنجا",
-      "sourceType": "verified",
-      "category": "politics",
-      "mergedCount": 1,
-      "channelType": "news"
-    },
-    {
-      "id": "دبنجا-9-1797248917000",
-      "title": "Dabanga puts Sudan’s collapsing health system and doctors’ concerns in focus",
-      "summary": "The Sudan Doctors Syndicate and Sudan Doctors Network have highlighted Radio Dabanga’s coverage of Sudan’s... The post Dabanga puts Sudan’s collapsing health system and doctors’ concerns in focus appeared first on Dabanga Radio TV Online .",
-      "url": "https://www.dabangasudan.org/en/all-news/article/dabanga-puts-sudans-collapsing-health-system-and-doctors-concerns-in-focus",
-      "publishedAt": 1797248917000,
-      "source": "دبنجا",
-      "sourceType": "verified",
-      "category": "humanitarian",
-      "mergedCount": 1,
-      "channelType": "news"
-    },
-    {
-      "id": "دبنجا-10-1797248541000",
-      "title": "Sudanese Teachers Committee and El Gezira farmers ‘praise Dabanga’s role’ as radio marks 18 years",
-      "summary": "The Sudanese Teachers Committee and the Alliance of El Gezira Farmers and Transporters have praised... The post Sudanese Teachers Committee and El Gezira farmers ‘praise Dabanga’s role’ as radio marks 18 years appeared first on Dabanga Radio TV Online .",
-      "url": "https://www.dabangasudan.org/en/all-news/article/sudanese-teachers-committee-and-el-gezira-farmers-praise-dabangas-role-as-radio-marks-18-years",
-      "publishedAt": 1797248541000,
-      "source": "دبنجا",
-      "sourceType": "verified",
-      "category": "sports",
       "mergedCount": 1,
       "channelType": "news"
     },
