@@ -1,10 +1,70 @@
 {
-  "generatedAt": 1797840726918,
+  "generatedAt": 1797876205834,
   "feedsOk": 5,
   "feedsTotal": 5,
   "items": [
     {
-      "id": "دبنجا-0-1797780300000",
+      "id": "الجزيرة-0-1797874326000",
+      "title": "Sudan gold mine collapse kills at least 30 people",
+      "summary": "The Sudanese ⁠Mineral Resources Company says deadly incident occurred after a ladder inside the shaft broke.",
+      "url": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
+      "publishedAt": 1797874326000,
+      "source": "الجزيرة",
+      "sourceType": "verified",
+      "category": "politics",
+      "mergedCount": 1,
+      "channelType": "news"
+    },
+    {
+      "id": "الجزيرة-1-1797868092000",
+      "title": "Sudan drone attack kills more than 40 civilians, says MSF",
+      "summary": "Sudan drone attack kills more than 40 civilians, says MSF",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf?traffic_source=rss",
+      "publishedAt": 1797868092000,
+      "source": "الجزيرة",
+      "sourceType": "verified",
+      "category": "politics",
+      "mergedCount": 1,
+      "channelType": "news"
+    },
+    {
+      "id": "دبنجا-0-1797865768000",
+      "title": "Sudan: 35 miners killed in Kassala shaft collapse",
+      "summary": "At least 35 artisanal miners have been killed and nine others injured after a shaft... The post Sudan: 35 miners killed in Kassala shaft collapse appeared first on Dabanga Radio TV Online .",
+      "url": "https://www.dabangasudan.org/en/all-news/article/sudan-35-miners-killed-in-kassala-shaft-collapse",
+      "publishedAt": 1797865768000,
+      "source": "دبنجا",
+      "sourceType": "verified",
+      "category": "politics",
+      "mergedCount": 1,
+      "channelType": "news"
+    },
+    {
+      "id": "دبنجا-1-1797849360000",
+      "title": "Human Rights Watch: ‘Civilians, including aid workers, arbitrarily detained in Sudan’s Nuba Mountains’",
+      "summary": "Human Rights Watch (HRW) says the Sudan People&#8217;s Liberation Movement-North (SPLM-N) has been arbitrarily detaining... The post Human Rights Watch: ‘Civilians, including aid workers, arbitrarily detained in Sudan’s Nuba Mountains’ appeared first on Dabanga Radio TV Online .",
+      "url": "https://www.dabangasudan.org/en/all-news/article/human-rights-watch-civilians-including-aid-workers-arbitrarily-detained-in-sudans-nuba-mountains",
+      "publishedAt": 1797849360000,
+      "source": "دبنجا",
+      "sourceType": "verified",
+      "category": "humanitarian",
+      "mergedCount": 1,
+      "channelType": "news"
+    },
+    {
+      "id": "دبنجا-2-1797845460000",
+      "title": "Call for action in Sudan’s Kassala as felling devastates Abu Alaqa gum arabic forest",
+      "summary": "By Suleiman Siri Once a popular natural retreat for residents of Kassala and its surrounding... The post Call for action in Sudan’s Kassala as felling devastates Abu Alaqa gum arabic forest appeared first on Dabanga Radio TV Online .",
+      "url": "https://www.dabangasudan.org/en/all-news/article/call-for-action-in-sudans-kassala-as-felling-encroachment-devastate-abu-alaqa-forest",
+      "publishedAt": 1797845460000,
+      "source": "دبنجا",
+      "sourceType": "verified",
+      "category": "politics",
+      "mergedCount": 1,
+      "channelType": "news"
+    },
+    {
+      "id": "دبنجا-3-1797780300000",
       "title": "Sudan war: More civilians die in Darfur drone strikes, UN raises alarm",
       "summary": "The UN humanitarian office has voiced grave concern over deadly drone strikes in Nyala, South... The post Sudan war: More civilians die in Darfur drone strikes, UN raises alarm appeared first on Dabanga Radio TV Online .",
       "url": "https://www.dabangasudan.org/en/all-news/article/sudan-war-more-civilians-die-in-darfur-drone-strikes-un-raises-alarm",
@@ -16,7 +76,7 @@
       "channelType": "news"
     },
     {
-      "id": "دبنجا-1-1797777698000",
+      "id": "دبنجا-4-1797777698000",
       "title": "Sudanese listeners hail Radio Dabanga’s role as station marks 18 years on air",
       "summary": "Sudanese listeners have hailed Radio Dabanga as an essential source of news and information amid... The post Sudanese listeners hail Radio Dabanga’s role as station marks 18 years on air appeared first on Dabanga Radio TV Online .",
       "url": "https://www.dabangasudan.org/en/all-news/article/sudanese-listeners-hail-radio-dabangas-role-as-station-marks-18-years-on-air",
@@ -28,7 +88,7 @@
       "channelType": "news"
     },
     {
-      "id": "دبنجا-2-1797771720000",
+      "id": "دبنجا-5-1797771720000",
       "title": "Sudan displacement needs mount in Blue Nile state and eastern Chad",
       "summary": "More than 5,500 people displaced from Kurmuk locality are living in camps in Blue Nile... The post Sudan displacement needs mount in Blue Nile state and eastern Chad appeared first on Dabanga Radio TV Online .",
       "url": "https://www.dabangasudan.org/en/all-news/article/sudan-displacement-needs-mount-in-blue-nile-state-and-eastern-chad",
@@ -40,7 +100,7 @@
       "channelType": "news"
     },
     {
-      "id": "دبنجا-3-1797770340000",
+      "id": "دبنجا-6-1797770340000",
       "title": "Hamdok warns of famine in Sudan and appeals for international help to save lives",
       "summary": "Former prime minister Abdalla Hamdok says Sudan’s war, now entering its fourth year, has devastated... The post Hamdok warns of famine in Sudan and appeals for international help to save lives appeared first on Dabanga Radio TV Online .",
       "url": "https://www.dabangasudan.org/en/all-news/article/hamdok-warns-of-famine-in-sudan-and-appeals-for-international-help-to-save-lives",
@@ -52,7 +112,7 @@
       "channelType": "news"
     },
     {
-      "id": "دبنجا-4-1797766200000",
+      "id": "دبنجا-7-1797766200000",
       "title": "Emergency Lawyers: 51 held in Sudan prison on political charges for nearly three years",
       "summary": "The Emergency Lawyers group says 51 people have been held in El Houtiya prison in... The post Emergency Lawyers: 51 held in Sudan prison on political charges for nearly three years appeared first on Dabanga Radio TV Online .",
       "url": "https://www.dabangasudan.org/en/all-news/article/emergency-lawyers-51-held-in-sudan-prison-on-political-charges-for-nearly-three-years",
@@ -64,7 +124,7 @@
       "channelType": "news"
     },
     {
-      "id": "دبنجا-5-1797763740000",
+      "id": "دبنجا-8-1797763740000",
       "title": "Starlink now accounts for 30% of internet traffic in Sudan",
       "summary": "Data from Cloudflare Radar shows that Starlink accounted for 30% of internet traffic in Sudan... The post Starlink now accounts for 30% of internet traffic in Sudan appeared first on Dabanga Radio TV Online .",
       "url": "https://www.dabangasudan.org/en/all-news/article/starlink-now-accounts-for-30-of-internet-traffic-in-sudan",
@@ -76,7 +136,7 @@
       "channelType": "news"
     },
     {
-      "id": "دبنجا-6-1797681300000",
+      "id": "دبنجا-9-1797681300000",
       "title": "International Migrants Day 2026: ‘Beyond the Journey’, how migration is reshaping Sudan and its people",
       "summary": "By Iman Ibrahim On 18 December, International Migrants Day* turned attention to the lives people... The post International Migrants Day 2026: ‘Beyond the Journey’, how migration is reshaping Sudan and its people appeared first on Dabanga Radio TV Online .",
       "url": "https://www.dabangasudan.org/en/all-news/article/international-migrants-day-2026-beyond-the-journey-how-migration-is-reshaping-sudan-and-its-people",
@@ -112,35 +172,11 @@
       "channelType": "news"
     },
     {
-      "id": "دبنجا-7-1797513066000",
+      "id": "دبنجا-10-1797513066000",
       "title": "‘SAF drone strikes kill 16 civilians in West Kordofan’",
       "summary": "At least 16 civilians have been killed in two reported Sudanese Armed Forces drone strikes... The post ‘SAF drone strikes kill 16 civilians in West Kordofan’ appeared first on Dabanga Radio TV Online .",
       "url": "https://www.dabangasudan.org/en/all-news/article/saf-drone-strikes-kill-16-civilians-in-west-kordofan",
       "publishedAt": 1797513066000,
-      "source": "دبنجا",
-      "sourceType": "verified",
-      "category": "politics",
-      "mergedCount": 1,
-      "channelType": "news"
-    },
-    {
-      "id": "دبنجا-8-1797512816000",
-      "title": "Kigali meeting agrees on humanitarian truce before Sudan political dialogue",
-      "summary": "Sudanese political and civilian groups have agreed to pursue a humanitarian truce before launching an... The post Kigali meeting agrees on humanitarian truce before Sudan political dialogue appeared first on Dabanga Radio TV Online .",
-      "url": "https://www.dabangasudan.org/en/all-news/article/kigali-meeting-agrees-on-humanitarian-truce-before-sudan-political-dialogue",
-      "publishedAt": 1797512816000,
-      "source": "دبنجا",
-      "sourceType": "verified",
-      "category": "humanitarian",
-      "mergedCount": 1,
-      "channelType": "news"
-    },
-    {
-      "id": "دبنجا-9-1797453063000",
-      "title": "Drone attacks on El Gedaref target SAF HQ and kills intelligence officer",
-      "summary": "A military intelligence non-commissioned officer was killed and others injured when drones targeted the Sudanese... The post Drone attacks on El Gedaref target SAF HQ and kills intelligence officer appeared first on Dabanga Radio TV Online .",
-      "url": "https://www.dabangasudan.org/en/all-news/article/drone-attacks-on-el-gedaref-target-saf-hq-and-kills-intelligence-officer",
-      "publishedAt": 1797453063000,
       "source": "دبنجا",
       "sourceType": "verified",
       "category": "politics",
@@ -172,30 +208,6 @@
       "channelType": "news"
     },
     {
-      "id": "دبنجا-10-1797349494000",
-      "title": "At least 33 civilians killed in drone attacks and landmine explosions across West Kordofan and Blue Nile",
-      "summary": "At least 17 civilians have been killed in reported Sudanese Armed Forces drone attacks in... The post At least 33 civilians killed in drone attacks and landmine explosions across West Kordofan and Blue Nile appeared first on Dabanga Radio TV Online .",
-      "url": "https://www.dabangasudan.org/en/all-news/article/at-least-33-civilians-killed-in-drone-attacks-and-landmine-explosions-across-west-kordofan-and-blue-nile",
-      "publishedAt": 1797349494000,
-      "source": "دبنجا",
-      "sourceType": "verified",
-      "category": "politics",
-      "mergedCount": 1,
-      "channelType": "news"
-    },
-    {
-      "id": "دبنجا-11-1797346825000",
-      "title": "Eight countries warn against military escalation on Sudan’s eastern borders",
-      "summary": "Egypt and seven other countries have warned against further military escalation in Sudan, expressing concern... The post Eight countries warn against military escalation on Sudan’s eastern borders appeared first on Dabanga Radio TV Online .",
-      "url": "https://www.dabangasudan.org/en/all-news/article/eight-countries-warn-against-military-escalation-on-sudans-eastern-borders",
-      "publishedAt": 1797346825000,
-      "source": "دبنجا",
-      "sourceType": "verified",
-      "category": "politics",
-      "mergedCount": 1,
-      "channelType": "news"
-    },
-    {
       "id": "النيلين-4-1797049848000",
       "title": "قائد قوات تمبور يؤكد دعمه لهلال الفاشر",
       "summary": "أكد اللواء مصطفى سعد الله، قائد حركة تحرير السودان &#8211; قيادة مصطفى تمبور &#8211; قطاع شمال دارفور، أن الحركة ستظل سنداً وداعماً لفريق هلال الفاشر حتى يحقق الأهداف المنشودة محلياً، مشيداً بالمستوى المميز والنتائج الإيجابية التي حققها الفريق في الدوري الممتاز حتى الآن. وقال اللواء سعد الله إن ما شاهده في معسكر الفريق يعكس حجم &#8230;",
@@ -216,18 +228,6 @@
       "source": "النيلين",
       "sourceType": "verified",
       "category": "tech",
-      "mergedCount": 1,
-      "channelType": "news"
-    },
-    {
-      "id": "النيلين-6-1797006434000",
-      "title": "الإعيسر: ترشح إماراتية لمنصب الأمين العام للأمم المتحدة يثير تساؤلات بشأن حماية ضحايا الحرب في السودان",
-      "summary": "أكد وزير الثقافة والإعلام والآثار والسياحة الاستاذ خالد الإعيسر أن ترشح الإماراتية لانا نسيبة لمنصب الأمين العام للأمم المتحدة يثير تساؤلات جوهرية بشأن مصداقية المنظمة الدولية وقدرتها على حماية ضحايا الحرب في السودان، في ظل الاتهامات الموجهة لدولة الإمارات بدعم مليشيا الدعم السريع، وما ترتب على ذلك من انتهاكات إنسانية واسعة. وقال الإعيسر، في منشور &#8230;",
-      "url": "https://www.alnilin.com/13491951.htm",
-      "publishedAt": 1797006434000,
-      "source": "النيلين",
-      "sourceType": "verified",
-      "category": "politics",
       "mergedCount": 1,
       "channelType": "news"
     }

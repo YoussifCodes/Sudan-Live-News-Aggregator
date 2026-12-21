@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797840726921,
+  "generatedAt": 1797876205836,
   "trends": [
     {
       "rank": 1,
@@ -8,22 +8,22 @@
     },
     {
       "rank": 2,
-      "query": "blue nile",
+      "query": "sudan",
       "platform": "Sudan Live"
     },
     {
       "rank": 3,
-      "query": "west kordofan",
+      "query": "civilians",
       "platform": "Sudan Live"
     },
     {
       "rank": 4,
-      "query": "drone attacks",
+      "query": "drone",
       "platform": "Sudan Live"
     },
     {
       "rank": 5,
-      "query": "sudan",
+      "query": "collapse",
       "platform": "Sudan Live"
     }
   ]
