@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797952296531,
+  "generatedAt": 1797972967176,
   "trends": [
     {
       "rank": 1,
@@ -8,22 +8,22 @@
     },
     {
       "rank": 2,
-      "query": "kassala",
+      "query": "war",
       "platform": "Sudan Live"
     },
     {
       "rank": 3,
-      "query": "civilians",
+      "query": "regional",
       "platform": "Sudan Live"
     },
     {
       "rank": 4,
-      "query": "years",
+      "query": "chad",
       "platform": "Sudan Live"
     },
     {
       "rank": 5,
-      "query": "international",
+      "query": "radio",
       "platform": "Sudan Live"
     }
   ]
