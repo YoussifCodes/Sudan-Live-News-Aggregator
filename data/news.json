@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797923615878,
+  "generatedAt": 1797952296528,
   "feedsOk": 5,
   "feedsTotal": 5,
   "items": [
@@ -144,18 +144,6 @@
       "source": "النيلين",
       "sourceType": "verified",
       "category": "sports",
-      "mergedCount": 1,
-      "channelType": "news"
-    },
-    {
-      "id": "دبنجا-10-1797513066000",
-      "title": "‘SAF drone strikes kill 16 civilians in West Kordofan’",
-      "summary": "At least 16 civilians have been killed in two reported Sudanese Armed Forces drone strikes... The post ‘SAF drone strikes kill 16 civilians in West Kordofan’ appeared first on Dabanga Radio TV Online .",
-      "url": "https://www.dabangasudan.org/en/all-news/article/saf-drone-strikes-kill-16-civilians-in-west-kordofan",
-      "publishedAt": 1797513066000,
-      "source": "دبنجا",
-      "sourceType": "verified",
-      "category": "politics",
       "mergedCount": 1,
       "channelType": "news"
     },

@@ -1,14 +1,14 @@
 {
-  "generatedAt": 1797923615880,
+  "generatedAt": 1797952296531,
   "trends": [
     {
       "rank": 1,
-      "query": "drone strikes",
+      "query": "sudan",
       "platform": "Sudan Live"
     },
     {
       "rank": 2,
-      "query": "sudan",
+      "query": "kassala",
       "platform": "Sudan Live"
     },
     {
@@ -18,12 +18,12 @@
     },
     {
       "rank": 4,
-      "query": "kassala",
+      "query": "years",
       "platform": "Sudan Live"
     },
     {
       "rank": 5,
-      "query": "drone",
+      "query": "international",
       "platform": "Sudan Live"
     }
   ]
