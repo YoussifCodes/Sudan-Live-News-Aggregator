@@ -1,19 +1,19 @@
 {
-  "generatedAt": 1798036436316,
+  "generatedAt": 1798057321759,
   "trends": [
     {
       "rank": 1,
-      "query": "sudan",
+      "query": "sudan radio",
       "platform": "Sudan Live"
     },
     {
       "rank": 2,
-      "query": "chad",
+      "query": "radio dabanga",
       "platform": "Sudan Live"
     },
     {
       "rank": 3,
-      "query": "war",
+      "query": "sudan",
       "platform": "Sudan Live"
     },
     {
@@ -23,7 +23,7 @@
     },
     {
       "rank": 5,
-      "query": "human",
+      "query": "dabanga",
       "platform": "Sudan Live"
     }
   ]
