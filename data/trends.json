@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797987436268,
+  "generatedAt": 1798008786135,
   "trends": [
     {
       "rank": 1,
@@ -8,22 +8,22 @@
     },
     {
       "rank": 2,
-      "query": "war",
-      "platform": "Sudan Live"
-    },
-    {
-      "rank": 3,
-      "query": "regional",
-      "platform": "Sudan Live"
-    },
-    {
-      "rank": 4,
       "query": "chad",
       "platform": "Sudan Live"
     },
     {
-      "rank": 5,
+      "rank": 3,
+      "query": "war",
+      "platform": "Sudan Live"
+    },
+    {
+      "rank": 4,
       "query": "radio",
+      "platform": "Sudan Live"
+    },
+    {
+      "rank": 5,
+      "query": "human",
       "platform": "Sudan Live"
     }
   ]
