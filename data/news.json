@@ -1,8 +1,20 @@
 {
-  "generatedAt": 1798123047736,
+  "generatedAt": 1798143916303,
   "feedsOk": 5,
   "feedsTotal": 5,
   "items": [
+    {
+      "id": "الجزيرة-0-1798135312000",
+      "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
+      "summary": "Sudan’s army says drones have attacked from Ethiopian territory, stoking fears of a wider regional conflict.",
+      "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
+      "publishedAt": 1798135312000,
+      "source": "الجزيرة",
+      "sourceType": "verified",
+      "category": "politics",
+      "mergedCount": 1,
+      "channelType": "news"
+    },
     {
       "id": "دبنجا-0-1798042719000",
       "title": "Sudan: Radio Dabanga brings news to Kordofan’s towns and villages, carrying the voices and concerns of rural communities",
