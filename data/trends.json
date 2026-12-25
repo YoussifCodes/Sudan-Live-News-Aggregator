@@ -1,19 +1,29 @@
 {
-  "generatedAt": 1798228803584,
+  "generatedAt": 1798242449347,
   "trends": [
     {
       "rank": 1,
-      "query": "sudan",
+      "query": "radio dabanga",
       "platform": "Sudan Live"
     },
     {
       "rank": 2,
-      "query": "rsf",
+      "query": "sudan radio",
       "platform": "Sudan Live"
     },
     {
       "rank": 3,
-      "query": "ethiopia",
+      "query": "sudan",
+      "platform": "Sudan Live"
+    },
+    {
+      "rank": 4,
+      "query": "radio",
+      "platform": "Sudan Live"
+    },
+    {
+      "rank": 5,
+      "query": "dabanga",
       "platform": "Sudan Live"
     }
   ]
