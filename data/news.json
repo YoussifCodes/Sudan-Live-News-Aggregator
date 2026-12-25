@@ -1,14 +1,14 @@
 {
-  "generatedAt": 1798158598583,
+  "generatedAt": 1798181332797,
   "feedsOk": 5,
   "feedsTotal": 5,
   "items": [
     {
-      "id": "الجزيرة-0-1798135312000",
-      "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
-      "summary": "Sudan’s army says drones have attacked from Ethiopian territory, stoking fears of a wider regional conflict.",
-      "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
-      "publishedAt": 1798135312000,
+      "id": "الجزيرة-0-1798176535000",
+      "title": "Khartoum’s Christians look to church for hope after years of Sudan war",
+      "summary": "Scattered congregations make it hard for Christians returning to Sudan&#039;s capital to worship together again.",
+      "url": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
+      "publishedAt": 1798176535000,
       "source": "الجزيرة",
       "sourceType": "verified",
       "category": "politics",
@@ -204,18 +204,6 @@
       "source": "النيلين",
       "sourceType": "verified",
       "category": "sports",
-      "mergedCount": 1,
-      "channelType": "news"
-    },
-    {
-      "id": "النيلين-5-1797020486000",
-      "title": "الجالية السُّودانية بأنقرة تُطلق موقعها الإلكتروني مع أوّل نِظام عضوية رقمية من نوعه بين الجّاليات",
-      "summary": "أطلق المكتب التّنفيذي للجالية السُّودانية بالعاصمة التُّركية أنقرة، الموقع الإلكتروني للجّالية مُتضمِّنا خِدمة جديدة يتم إطلاقها لأوّل مرة على مُستوى الجّاليات السُّودانية في كُل العالم، وهي خِدمة التّسجيل الإلكتروني واستخراج بطاقة عُضوية رقمية فور الإعتماد مِن مكتب الجّالية. الموقع الذي جاء باسم مُعبِّر للرّوابط والعلاقات ما بين السُّودان وتُركيا وهو يحمل اسم sudankara تحت الإمتداد &#8230;",
-      "url": "https://www.alnilin.com/13491973.htm",
-      "publishedAt": 1797020486000,
-      "source": "النيلين",
-      "sourceType": "verified",
-      "category": "tech",
       "mergedCount": 1,
       "channelType": "news"
     }
