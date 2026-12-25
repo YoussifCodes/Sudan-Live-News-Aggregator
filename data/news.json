@@ -1,10 +1,34 @@
 {
-  "generatedAt": 1798208831175,
-  "feedsOk": 5,
+  "generatedAt": 1798228803582,
+  "feedsOk": 4,
   "feedsTotal": 5,
   "items": [
     {
-      "id": "الجزيرة-0-1798200327000",
+      "id": "النيلين-0-1798211520000",
+      "title": "الجيش السوداني: تمكنا من تدمير قوات العدو التي هاجمت مواقعنا في المنطقة الشرقية ومعبر القلابات",
+      "summary": "القيادة العامة لقوات الشعب المسلحة بيان الجمعة ٢٥ ديسمبر ٢٠٢٦م بحمد الله وتوفيقه، تمكنت القوات المسلحة من تكسير وتدمير قوات العدو التي هاجمت مواقعنا في المنطقة الشرقية ومعبر القلابات الحدودي منذ فجر اليوم وكبدتها خسائر فادحة في المعدات والأرواح وأجبرتها علي الفرار إلى داخل دولة إثيوبيا تجرجر الخيبة والانهزام نصرٌ من الله وفتحٌ قريب الناطق &#8230;",
+      "url": "https://www.alnilin.com/13492834.htm",
+      "publishedAt": 1798211520000,
+      "source": "النيلين",
+      "sourceType": "verified",
+      "category": "politics",
+      "mergedCount": 1,
+      "channelType": "news"
+    },
+    {
+      "id": "الجزيرة-0-1798208972000",
+      "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+      "summary": "The pope also decries the threat of AI and people&#039;s &#039;thirst for profit and success&#039; instead of building together.",
+      "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
+      "publishedAt": 1798208972000,
+      "source": "الجزيرة",
+      "sourceType": "verified",
+      "category": "politics",
+      "mergedCount": 1,
+      "channelType": "news"
+    },
+    {
+      "id": "الجزيرة-1-1798200327000",
       "title": "Sudan accuses RSF of launching attacks from Ethiopia",
       "summary": "Sudan’s army says RSF fighters crossed from Ethiopian territory to launch attacks in Gadarif",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss",
@@ -16,7 +40,7 @@
       "channelType": "news"
     },
     {
-      "id": "الجزيرة-1-1798193052000",
+      "id": "الجزيرة-2-1798193052000",
       "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
       "summary": "Sudan&#039;s army says it thwarted an RSF cross-border attack near the Ethiopian border, escalating tensions in the region.",
       "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
@@ -28,139 +52,7 @@
       "channelType": "news"
     },
     {
-      "id": "دبنجا-0-1798110060000",
-      "title": "Sudan: Emergency rooms and resistance committees hail Radio Dabanga as a voice for revolution, freedom, and public services",
-      "summary": "#Dabanga18 #KeepDabangaonAir Members of emergency rooms and resistance committees across Sudan have praised Radio Dabanga... The post Sudan: Emergency rooms and resistance committees hail Radio Dabanga as a voice for revolution, freedom, and public services appeared first on Dabanga Radio TV Online .",
-      "url": "https://www.dabangasudan.org/en/all-news/article/sudan-emergency-rooms-and-resistance-committees-hail-radio-dabanga-as-a-voice-for-revolution-freedom-and-public-services",
-      "publishedAt": 1798110060000,
-      "source": "دبنجا",
-      "sourceType": "verified",
-      "category": "politics",
-      "mergedCount": 1,
-      "channelType": "news"
-    },
-    {
-      "id": "دبنجا-1-1798042719000",
-      "title": "Sudan: Radio Dabanga brings news to Kordofan’s towns and villages, carrying the voices and concerns of rural communities",
-      "summary": "#Dabanga18 #KeepDabangaonAir Across the towns, villages, and remote countryside of Kordofan, Radio Dabanga has become... The post Sudan: Radio Dabanga brings news to Kordofan’s towns and villages, carrying the voices and concerns of rural communities appeared first on Dabanga Radio TV Online .",
-      "url": "https://www.dabangasudan.org/en/all-news/article/sudan-radio-dabanga-brings-news-to-kordofans-towns-and-villages-carrying-the-voices-and-concerns-of-rural-communities",
-      "publishedAt": 1798042719000,
-      "source": "دبنجا",
-      "sourceType": "verified",
-      "category": "politics",
-      "mergedCount": 1,
-      "channelType": "news"
-    },
-    {
-      "id": "دبنجا-2-1798018320000",
-      "title": "Sudan: Radio Dabanga marks 18 years of broadcasting and connecting with listeners",
-      "summary": "#Dabanga18 #KeepDabangaonAir Listeners and community representatives in River Nile and Northern states have praised Radio... The post Sudan: Radio Dabanga marks 18 years of broadcasting and connecting with listeners appeared first on Dabanga Radio TV Online .",
-      "url": "https://www.dabangasudan.org/en/all-news/article/sudan-radio-dabanga-marks-18-years-of-broadcasting-and-connecting-with-listeners",
-      "publishedAt": 1798018320000,
-      "source": "دبنجا",
-      "sourceType": "verified",
-      "category": "politics",
-      "mergedCount": 1,
-      "channelType": "news"
-    },
-    {
-      "id": "دبنجا-3-1797955364000",
-      "title": "Sharp Sudan-Chad exchange as UNSC warns of regional escalation",
-      "summary": "The UN Security Council has warned that the expanding use of drones in Sudan is... The post Sharp Sudan-Chad exchange as UNSC warns of regional escalation appeared first on Dabanga Radio TV Online .",
-      "url": "https://www.dabangasudan.org/en/all-news/article/sharp-sudan-chad-exchange-as-unsc-warns-of-regional-escalation",
-      "publishedAt": 1797955364000,
-      "source": "دبنجا",
-      "sourceType": "verified",
-      "category": "politics",
-      "mergedCount": 1,
-      "channelType": "news"
-    },
-    {
-      "id": "دبنجا-4-1797946800000",
-      "title": "IOM Sudan displacement: November marks third-highest monthly toll since war began",
-      "summary": "Sudan recorded 44 incidents that triggered displacement in November, forcing 84,971 people from their homes,... The post IOM Sudan displacement: November marks third-highest monthly toll since war began appeared first on Dabanga Radio TV Online .",
-      "url": "https://www.dabangasudan.org/en/all-news/article/iom-sudan-displacement-november-marks-third-highest-monthly-toll-since-war-began",
-      "publishedAt": 1797946800000,
-      "source": "دبنجا",
-      "sourceType": "verified",
-      "category": "politics",
-      "mergedCount": 1,
-      "channelType": "news"
-    },
-    {
-      "id": "دبنجا-5-1797938940000",
-      "title": "Former oil minister: Sudan petrol price cut ‘a political bubble’",
-      "summary": "Former Energy and Oil Minister Adel Ibrahim has criticised the government’s decision to reduce petrol... The post Former oil minister: Sudan petrol price cut ‘a political bubble’ appeared first on Dabanga Radio TV Online .",
-      "url": "https://www.dabangasudan.org/en/all-news/article/former-oil-minister-sudan-petrol-price-cut-a-political-bubble",
-      "publishedAt": 1797938940000,
-      "source": "دبنجا",
-      "sourceType": "verified",
-      "category": "politics",
-      "mergedCount": 1,
-      "channelType": "news"
-    },
-    {
-      "id": "دبنجا-6-1797937200000",
-      "title": "Dabanga 18: ‘Radio connecting Sudan’s youth and peacebuilding communities’",
-      "summary": "As Radio Dabanga marks 18 years of broadcasting, Sudanese youth activists and peacebuilding advocates have... The post Dabanga 18: ‘Radio connecting Sudan’s youth and peacebuilding communities’ appeared first on Dabanga Radio TV Online .",
-      "url": "https://www.dabangasudan.org/en/all-news/article/dabanga-18-radio-connecting-sudans-youth-and-peacebuilding-communities",
-      "publishedAt": 1797937200000,
-      "source": "دبنجا",
-      "sourceType": "verified",
-      "category": "politics",
-      "mergedCount": 1,
-      "channelType": "news"
-    },
-    {
-      "id": "دبنجا-7-1797934920000",
-      "title": "Sudanese mother, daughter slain in eastern Chad axe attack",
-      "summary": "A Sudanese woman and her 17-year-old daughter have been killed in an axe attack inside... The post Sudanese mother, daughter slain in eastern Chad axe attack appeared first on Dabanga Radio TV Online .",
-      "url": "https://www.dabangasudan.org/en/all-news/article/sudanese-mother-daughter-slain-in-eastern-chad-axe-attack",
-      "publishedAt": 1797934920000,
-      "source": "دبنجا",
-      "sourceType": "verified",
-      "category": "politics",
-      "mergedCount": 1,
-      "channelType": "news"
-    },
-    {
-      "id": "دبنجا-8-1797930660000",
-      "title": "Testimonies from western and central Sudan&#8230; when radio is the last resort!",
-      "summary": "In the Palm camp in the Khazan Jadid area of Sheiria locality, East Darfur, women&#8217;s... The post Testimonies from western and central Sudan&#8230; when radio is the last resort! appeared first on Dabanga Radio TV Online .",
-      "url": "https://www.dabangasudan.org/en/all-news/article/radio-dabanga-brings-news-to-coffee-gatherings-and-eases-the-isolation-of-displacement-camps",
-      "publishedAt": 1797930660000,
-      "source": "دبنجا",
-      "sourceType": "verified",
-      "category": "politics",
-      "mergedCount": 1,
-      "channelType": "news"
-    },
-    {
-      "id": "دبنجا-9-1797891120000",
-      "title": "Sudan’s human solidarity networks step up as international support falls short",
-      "summary": "By Iman Ibrahim International Human Solidarity Day, observed globally on 20 December 2026, highlights the... The post Sudan’s human solidarity networks step up as international support falls short appeared first on Dabanga Radio TV Online .",
-      "url": "https://www.dabangasudan.org/en/all-news/article/sudans-human-solidarity-networks-step-up-as-international-support-falls-short",
-      "publishedAt": 1797891120000,
-      "source": "دبنجا",
-      "sourceType": "verified",
-      "category": "politics",
-      "mergedCount": 1,
-      "channelType": "news"
-    },
-    {
-      "id": "دبنجا-10-1797865768000",
-      "title": "Sudan: 35 miners killed in Kassala shaft collapse",
-      "summary": "At least 35 artisanal miners have been killed and nine others injured after a shaft... The post Sudan: 35 miners killed in Kassala shaft collapse appeared first on Dabanga Radio TV Online .",
-      "url": "https://www.dabangasudan.org/en/all-news/article/sudan-35-miners-killed-in-kassala-shaft-collapse",
-      "publishedAt": 1797865768000,
-      "source": "دبنجا",
-      "sourceType": "verified",
-      "category": "politics",
-      "mergedCount": 1,
-      "channelType": "news"
-    },
-    {
-      "id": "النيلين-0-1797619356000",
+      "id": "النيلين-1-1797619356000",
       "title": "وزارة التعليم &#8211; الخرطوم تلغي عطلة الفترة الأولى وتعدّل التقويم الدراسي 2026 &#8211; 2027",
       "summary": "أصدر وزير التعليم والتربية الوطنية بولاية الخرطوم الاستاذ عبداللطيف شاكر عبد اللطيف، قراراً يقضي بتعديل التقويم الدراسي للعام 2026 &#8211; 2027م، وذلك بتعويض الفاقد في الأسبوع الأول من العام الدراسي. وأعلنت الوزارة في خطاب رسمي موجه إلى مديري الإدارات العامة بالوزارة، عن إلغاء عطلة الفترة الأولى، والتي كانت مقررة في الفترة من الخميس 24 / &#8230;",
       "url": "https://www.alnilin.com/13492714.htm",
@@ -172,7 +64,7 @@
       "channelType": "news"
     },
     {
-      "id": "النيلين-1-1797618204000",
+      "id": "النيلين-2-1797618204000",
       "title": "الهلال يرفض السقوط.. ويفرض التعادل على بيراميدز في القاهرة",
       "summary": "في ليلة ظن فيها جمهور بيراميدز أن الفوز قادم لا محالة، وقف الهلال السوداني بعناد كبير ليخطف نقطة ثمينة ويفرض التعادل بنتيجة 1-1، في المباراة التي جمعت الفريقين مساء اليوم الجمعة، ضمن منافسات الجولة الثالثة من دور المجموعات ببطولة دوري أبطال إفريقيا، على ملعب 30 يونيو (الدفاع الجوي) بالقاهرة، ليؤكد الفريق السوداني أنه منافس لا &#8230;",
       "url": "https://www.alnilin.com/13492713.htm",
@@ -184,7 +76,7 @@
       "channelType": "news"
     },
     {
-      "id": "النيلين-2-1797445769000",
+      "id": "النيلين-3-1797445769000",
       "title": "مناوي يتفقد جرحى القوة المشتركة ويعلن تسلم 5 ملايين دولار من البرهان لصندوق الجرحي",
       "summary": "تفقد حاكم إقليم دارفور مني أركو مناوي، اليوم، برفقة عدد من قيادات القوة المشتركة لحركات الكفاح المسلح، مقر جرحى القوة المشتركة، ووقف على احتياجاتهم وأوضاعهم الصحية والإنسانية. وأكد مناوي خلال مخاطبته الجرحى، أنه تسلم تبرع القائد العام للقوات المسلحة رئيس مجلس السيادة الفريق أول ركن عبد الفتاح البرهان، لصندوق الجرحى بمبلغ خمسة ملايين دولار، إلى &#8230;",
       "url": "https://www.alnilin.com/13492678.htm",
@@ -196,7 +88,7 @@
       "channelType": "news"
     },
     {
-      "id": "النيلين-3-1797445600000",
+      "id": "النيلين-4-1797445600000",
       "title": "حركة أمهرة فانو الوطنية الإثيوبية: حكومة أديس أبابا تستضيف معسكرات لمليشيا الدعم السريع قرب الحدود السودانية",
       "summary": "​أكدت حركة أمهرة فانو الوطنية الإثيوبية أن السلطات الإثيوبية تستضيف آلاف المقاتلين من مليشيا الدعم السريع في منطقتي غوندار وميتيما بعد أن تلقوا تدريباً عسكرياً داخل قواعد عسكرية إثيوبية، الأمر الذي يثير مخاوف من زعزعة استقرار الحدود، وهو ما أشارت إليه ثماني دول عربية وإسلامية محذرةً من مغبة تداعيات مثل هذا التحشيد على المنطقة والإقليم. &#8230;",
       "url": "https://www.alnilin.com/13492679.htm",
@@ -204,18 +96,6 @@
       "source": "النيلين",
       "sourceType": "verified",
       "category": "politics",
-      "mergedCount": 1,
-      "channelType": "news"
-    },
-    {
-      "id": "النيلين-4-1797049848000",
-      "title": "قائد قوات تمبور يؤكد دعمه لهلال الفاشر",
-      "summary": "أكد اللواء مصطفى سعد الله، قائد حركة تحرير السودان &#8211; قيادة مصطفى تمبور &#8211; قطاع شمال دارفور، أن الحركة ستظل سنداً وداعماً لفريق هلال الفاشر حتى يحقق الأهداف المنشودة محلياً، مشيداً بالمستوى المميز والنتائج الإيجابية التي حققها الفريق في الدوري الممتاز حتى الآن. وقال اللواء سعد الله إن ما شاهده في معسكر الفريق يعكس حجم &#8230;",
-      "url": "https://www.alnilin.com/13491950.htm",
-      "publishedAt": 1797049848000,
-      "source": "النيلين",
-      "sourceType": "verified",
-      "category": "sports",
       "mergedCount": 1,
       "channelType": "news"
     }
