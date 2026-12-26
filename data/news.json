@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798242449344,
+  "generatedAt": 1798257545415,
   "feedsOk": 5,
   "feedsTotal": 5,
   "items": [
@@ -10,18 +10,6 @@
       "url": "https://www.alnilin.com/13492834.htm",
       "publishedAt": 1798211520000,
       "source": "النيلين",
-      "sourceType": "verified",
-      "category": "politics",
-      "mergedCount": 1,
-      "channelType": "news"
-    },
-    {
-      "id": "الجزيرة-0-1798208972000",
-      "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
-      "summary": "The pope also decries the threat of AI and people&#039;s &#039;thirst for profit and success&#039; instead of building together.",
-      "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
-      "publishedAt": 1798208972000,
-      "source": "الجزيرة",
       "sourceType": "verified",
       "category": "politics",
       "mergedCount": 1,
