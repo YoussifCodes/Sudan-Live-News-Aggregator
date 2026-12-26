@@ -1,8 +1,32 @@
 {
-  "generatedAt": 1798257545415,
+  "generatedAt": 1798282261401,
   "feedsOk": 5,
   "feedsTotal": 5,
   "items": [
+    {
+      "id": "الجزيرة-0-1798278512000",
+      "title": "What’s happening along the Sudan-Ethiopia border?",
+      "summary": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
+      "publishedAt": 1798278512000,
+      "source": "الجزيرة",
+      "sourceType": "verified",
+      "category": "politics",
+      "mergedCount": 1,
+      "channelType": "news"
+    },
+    {
+      "id": "الجزيرة-1-1798271715000",
+      "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+      "summary": "Addis Ababa says it rejects attempts to attribute the RSF&#039;s recent attacks in Sudan to the Ethiopian state.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
+      "publishedAt": 1798271715000,
+      "source": "الجزيرة",
+      "sourceType": "verified",
+      "category": "politics",
+      "mergedCount": 1,
+      "channelType": "news"
+    },
     {
       "id": "النيلين-0-1798211520000",
       "title": "الجيش السوداني: تمكنا من تدمير قوات العدو التي هاجمت مواقعنا في المنطقة الشرقية ومعبر القلابات",
