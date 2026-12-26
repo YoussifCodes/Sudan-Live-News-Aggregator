@@ -1,6 +1,6 @@
 {
-  "generatedAt": 1798303458381,
-  "feedsOk": 5,
+  "generatedAt": 1798317360953,
+  "feedsOk": 4,
   "feedsTotal": 5,
   "items": [
     {
@@ -12,30 +12,6 @@
       "source": "الجزيرة",
       "sourceType": "verified",
       "category": "humanitarian",
-      "mergedCount": 1,
-      "channelType": "news"
-    },
-    {
-      "id": "الجزيرة-1-1798278512000",
-      "title": "What’s happening along the Sudan-Ethiopia border?",
-      "summary": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
-      "publishedAt": 1798278512000,
-      "source": "الجزيرة",
-      "sourceType": "verified",
-      "category": "politics",
-      "mergedCount": 1,
-      "channelType": "news"
-    },
-    {
-      "id": "الجزيرة-2-1798271715000",
-      "title": "Sudan says Ethiopia’s ‘aggression’ through RSF is a ‘declaration of war’",
-      "summary": "Ethiopia denies involvement in the war as fighting continues near the al-Qallabat border crossing in eastern Sudan.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
-      "publishedAt": 1798271715000,
-      "source": "الجزيرة",
-      "sourceType": "verified",
-      "category": "politics",
       "mergedCount": 1,
       "channelType": "news"
     },
