@@ -1,10 +1,22 @@
 {
-  "generatedAt": 1798282261401,
+  "generatedAt": 1798303458381,
   "feedsOk": 5,
   "feedsTotal": 5,
   "items": [
     {
-      "id": "الجزيرة-0-1798278512000",
+      "id": "الجزيرة-0-1798297460000",
+      "title": "South Sudanese refugee honoured as ‘Poet of the Year’ in Kenya",
+      "summary": "A South Sudanese poet living in one of the world’s largest refugee camps has been recognised as ‘Poet of the Year&#039;.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya?traffic_source=rss",
+      "publishedAt": 1798297460000,
+      "source": "الجزيرة",
+      "sourceType": "verified",
+      "category": "humanitarian",
+      "mergedCount": 1,
+      "channelType": "news"
+    },
+    {
+      "id": "الجزيرة-1-1798278512000",
       "title": "What’s happening along the Sudan-Ethiopia border?",
       "summary": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
       "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
@@ -16,9 +28,9 @@
       "channelType": "news"
     },
     {
-      "id": "الجزيرة-1-1798271715000",
-      "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
-      "summary": "Addis Ababa says it rejects attempts to attribute the RSF&#039;s recent attacks in Sudan to the Ethiopian state.",
+      "id": "الجزيرة-2-1798271715000",
+      "title": "Sudan says Ethiopia’s ‘aggression’ through RSF is a ‘declaration of war’",
+      "summary": "Ethiopia denies involvement in the war as fighting continues near the al-Qallabat border crossing in eastern Sudan.",
       "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
       "publishedAt": 1798271715000,
       "source": "الجزيرة",
