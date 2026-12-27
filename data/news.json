@@ -1,8 +1,20 @@
 {
-  "generatedAt": 1798396813398,
+  "generatedAt": 1798411443964,
   "feedsOk": 4,
   "feedsTotal": 5,
   "items": [
+    {
+      "id": "الجزيرة-0-1798399655000",
+      "title": "Sudan declares Ethiopia an aggressor state over alleged attacks",
+      "summary": "Sudan’s has declared Ethiopia an aggressor state, accusing it of launching attacks from its territory on December 25.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
+      "publishedAt": 1798399655000,
+      "source": "الجزيرة",
+      "sourceType": "verified",
+      "category": "politics",
+      "mergedCount": 1,
+      "channelType": "news"
+    },
     {
       "id": "النيلين-0-1798391133000",
       "title": "برئاسة رئيس مجلس السيادة القائد العام .. مجلس الأمن والدفاع يعقد اجتماعه ويعلن إثيوبيا دولة معتدية على البلاد",
