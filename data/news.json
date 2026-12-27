@@ -1,8 +1,20 @@
 {
-  "generatedAt": 1798330622584,
+  "generatedAt": 1798352006983,
   "feedsOk": 4,
   "feedsTotal": 5,
   "items": [
+    {
+      "id": "الجزيرة-0-1798338637000",
+      "title": "Could Sudan’s eastern front trigger a wider regional conflict?",
+      "summary": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
+      "publishedAt": 1798338637000,
+      "source": "الجزيرة",
+      "sourceType": "verified",
+      "category": "politics",
+      "mergedCount": 1,
+      "channelType": "news"
+    },
     {
       "id": "النيلين-0-1798211520000",
       "title": "الجيش السوداني: تمكنا من تدمير قوات العدو التي هاجمت مواقعنا في المنطقة الشرقية ومعبر القلابات",
