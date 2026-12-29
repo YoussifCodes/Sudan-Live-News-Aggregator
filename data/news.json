@@ -1,14 +1,26 @@
 {
-  "generatedAt": 1798545228862,
+  "generatedAt": 1798572477046,
   "feedsOk": 4,
   "feedsTotal": 5,
   "items": [
     {
-      "id": "الجزيرة-0-1798535138000",
-      "title": "Salva Kiir seeks to extend 15-year rule in South Sudan election",
-      "summary": "South Sudan President Salva Kiir has launched his campaign for another term after more than 15 years in power.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/salva-kiir-seeks-to-extend-15-year-rule-in-south-sudan-election?traffic_source=rss",
-      "publishedAt": 1798535138000,
+      "id": "الجزيرة-0-1798569810000",
+      "title": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
+      "summary": "Sudan Doctors Network warns of further deaths as disease spreads at an overcrowded jail in Sudan’s Darfur region.",
+      "url": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says?traffic_source=rss",
+      "publishedAt": 1798569810000,
+      "source": "الجزيرة",
+      "sourceType": "verified",
+      "category": "politics",
+      "mergedCount": 1,
+      "channelType": "news"
+    },
+    {
+      "id": "الجزيرة-1-1798554270000",
+      "title": "Sudan’s army should choose dialogue over confrontation with Ethiopia",
+      "summary": "Ethiopia remains committed to de-escalation and a peaceful resolution of the Sudanese conflict.",
+      "url": "https://www.aljazeera.com/opinions/2026/12/29/sudans-army-should-choose-dialogue-over-confrontation-with-ethiopia?traffic_source=rss",
+      "publishedAt": 1798554270000,
       "source": "الجزيرة",
       "sourceType": "verified",
       "category": "politics",
