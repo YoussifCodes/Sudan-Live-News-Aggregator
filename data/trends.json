@@ -1,29 +1,29 @@
 {
-  "generatedAt": 1798645876279,
+  "generatedAt": 1798667099382,
   "trends": [
     {
       "rank": 1,
-      "query": "sudan ethiopia",
+      "query": "radio dabanga",
       "platform": "Sudan Live"
     },
     {
       "rank": 2,
-      "query": "sudan",
+      "query": "sudan ethiopia",
       "platform": "Sudan Live"
     },
     {
       "rank": 3,
-      "query": "ethiopia",
+      "query": "blue nile",
       "platform": "Sudan Live"
     },
     {
       "rank": 4,
-      "query": "border",
+      "query": "dabanga voice",
       "platform": "Sudan Live"
     },
     {
       "rank": 5,
-      "query": "arab",
+      "query": "sudan",
       "platform": "Sudan Live"
     }
   ]
