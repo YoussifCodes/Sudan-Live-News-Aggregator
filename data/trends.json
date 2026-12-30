@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798615899960,
+  "generatedAt": 1798645876279,
   "trends": [
     {
       "rank": 1,
@@ -8,22 +8,22 @@
     },
     {
       "rank": 2,
-      "query": "radio dabanga",
-      "platform": "Sudan Live"
-    },
-    {
-      "rank": 3,
       "query": "sudan",
       "platform": "Sudan Live"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "query": "ethiopia",
       "platform": "Sudan Live"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "query": "border",
+      "platform": "Sudan Live"
+    },
+    {
+      "rank": 5,
+      "query": "arab",
       "platform": "Sudan Live"
     }
   ]
