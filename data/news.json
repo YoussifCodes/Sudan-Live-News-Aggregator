@@ -1,8 +1,44 @@
 {
-  "generatedAt": 1798667099380,
+  "generatedAt": 1798682688519,
   "feedsOk": 4,
   "feedsTotal": 5,
   "items": [
+    {
+      "id": "الجزيرة-0-1798677646000",
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
+      "summary": "This is a breaking news story.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+      "publishedAt": 1798677646000,
+      "source": "الجزيرة",
+      "sourceType": "verified",
+      "category": "politics",
+      "mergedCount": 1,
+      "channelType": "news"
+    },
+    {
+      "id": "الجزيرة-1-1798675583000",
+      "title": "Why does Gadarif matter in Sudan’s war?",
+      "summary": "Its farms, grain reserves and border location give Gadarif major economic and military importance.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
+      "publishedAt": 1798675583000,
+      "source": "الجزيرة",
+      "sourceType": "verified",
+      "category": "politics",
+      "mergedCount": 1,
+      "channelType": "news"
+    },
+    {
+      "id": "الجزيرة-2-1798667312000",
+      "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
+      "summary": "Sudan&#039;s foreign minister has accused Ethiopia of allowing its territory to be used for attacks.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
+      "publishedAt": 1798667312000,
+      "source": "الجزيرة",
+      "sourceType": "verified",
+      "category": "politics",
+      "mergedCount": 1,
+      "channelType": "news"
+    },
     {
       "id": "دبنجا-0-1798663679000",
       "title": "From Kordofan to New Halfa and Port Sudan: testimonies show impact of Radio Dabanga’s reporting",
@@ -24,18 +60,6 @@
       "source": "دبنجا",
       "sourceType": "verified",
       "category": "humanitarian",
-      "mergedCount": 1,
-      "channelType": "news"
-    },
-    {
-      "id": "الجزيرة-0-1798644356000",
-      "title": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
-      "summary": "Sudan&#039;s foreign minister told Al Jazeera that they have &#039;neutralised&#039; the group that attacked its border with Ethiopia.",
-      "url": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
-      "publishedAt": 1798644356000,
-      "source": "الجزيرة",
-      "sourceType": "verified",
-      "category": "politics",
       "mergedCount": 1,
       "channelType": "news"
     },
