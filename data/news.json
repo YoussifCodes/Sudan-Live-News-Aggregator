@@ -1,10 +1,34 @@
 {
-  "generatedAt": 1798738723977,
+  "generatedAt": 1798758000585,
   "feedsOk": 4,
   "feedsTotal": 5,
   "items": [
     {
-      "id": "الجزيرة-0-1798733535000",
+      "id": "الجزيرة-0-1798751876000",
+      "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+      "summary": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+      "publishedAt": 1798751876000,
+      "source": "الجزيرة",
+      "sourceType": "verified",
+      "category": "politics",
+      "mergedCount": 1,
+      "channelType": "news"
+    },
+    {
+      "id": "الجزيرة-1-1798745090000",
+      "title": "Could the war in Sudan spread beyond its borders?",
+      "summary": "Tensions between Khartoum and Addis Ababa are surging.",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
+      "publishedAt": 1798745090000,
+      "source": "الجزيرة",
+      "sourceType": "verified",
+      "category": "politics",
+      "mergedCount": 1,
+      "channelType": "news"
+    },
+    {
+      "id": "الجزيرة-2-1798733535000",
       "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
       "summary": "Al Jazeera staff have paid tribute to cameraman Eltayib Hassan, who was killed in a drone strike on a hotel in Gedaref,",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
@@ -12,18 +36,6 @@
       "source": "الجزيرة",
       "sourceType": "verified",
       "category": "humanitarian",
-      "mergedCount": 1,
-      "channelType": "news"
-    },
-    {
-      "id": "الجزيرة-1-1798724933000",
-      "title": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
-      "summary": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss",
-      "publishedAt": 1798724933000,
-      "source": "الجزيرة",
-      "sourceType": "verified",
-      "category": "politics",
       "mergedCount": 1,
       "channelType": "news"
     },
@@ -153,18 +165,6 @@
       "summary": "The chairperson of the African Union Commission, Mahmoud Ali Youssouf, has expressed grave concern over... The post African Union urges Sudan and Ethiopia to address security concerns through dialogue appeared first on Dabanga Radio TV Online .",
       "url": "https://www.dabangasudan.org/en/all-news/article/african-union-urges-sudan-and-ethiopia-to-address-security-concerns-through-dialogue",
       "publishedAt": 1798473796000,
-      "source": "دبنجا",
-      "sourceType": "verified",
-      "category": "politics",
-      "mergedCount": 1,
-      "channelType": "news"
-    },
-    {
-      "id": "دبنجا-11-1798457760000",
-      "title": "Sudan recalls ambassador from Ethiopia, closes Galabat border crossing",
-      "summary": "Sudan’s foreign minister, Mohieddin Salem, has announced that the country’s ambassador to Ethiopia is being... The post Sudan recalls ambassador from Ethiopia, closes Galabat border crossing appeared first on Dabanga Radio TV Online .",
-      "url": "https://www.dabangasudan.org/en/all-news/article/sudan-recalls-ambassador-from-ethiopia-closes-galabat-border-crossing",
-      "publishedAt": 1798457760000,
       "source": "دبنجا",
       "sourceType": "verified",
       "category": "politics",

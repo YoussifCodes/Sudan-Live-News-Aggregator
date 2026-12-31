@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798738723979,
+  "generatedAt": 1798758000587,
   "trends": [
     {
       "rank": 1,
@@ -8,22 +8,22 @@
     },
     {
       "rank": 2,
-      "query": "blue nile",
+      "query": "drone strike",
       "platform": "Sudan Live"
     },
     {
       "rank": 3,
-      "query": "dabanga voice",
+      "query": "blue nile",
       "platform": "Sudan Live"
     },
     {
       "rank": 4,
-      "query": "sudan ethiopia",
+      "query": "dabanga voice",
       "platform": "Sudan Live"
     },
     {
       "rank": 5,
-      "query": "sudan",
+      "query": "sudan ethiopia",
       "platform": "Sudan Live"
     }
   ]
