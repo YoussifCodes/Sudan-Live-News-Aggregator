@@ -1,14 +1,14 @@
 {
-  "generatedAt": 1798774720646,
+  "generatedAt": 1798804847441,
   "feedsOk": 4,
   "feedsTotal": 5,
   "items": [
     {
-      "id": "الجزيرة-0-1798751876000",
-      "title": "UN condemns drone strike that killed Al Jazeera cameraman in Sudan",
-      "summary": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
-      "publishedAt": 1798751876000,
+      "id": "الجزيرة-0-1798802134000",
+      "title": "Stolen cars, lost livelihoods: Sudanese pledge to recover losses from war",
+      "summary": "War-displaced owners face fraud and extortion while trying to recover stolen vehicles in Sudan.",
+      "url": "https://www.aljazeera.com/features/2027/1/1/stolen-cars-lost-livelihoods-sudanese-pledge-to-recover-losses-from-war?traffic_source=rss",
+      "publishedAt": 1798802134000,
       "source": "الجزيرة",
       "sourceType": "verified",
       "category": "politics",
@@ -16,11 +16,11 @@
       "channelType": "news"
     },
     {
-      "id": "الجزيرة-1-1798745090000",
-      "title": "Could the war in Sudan spread beyond its borders?",
-      "summary": "Tensions between Khartoum and Addis Ababa are surging.",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
-      "publishedAt": 1798745090000,
+      "id": "الجزيرة-1-1798787427000",
+      "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
+      "summary": "Sudan said it has evidence of the RSF launching drone attacks from Ethiopia, raising fears of a larger conflict.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
+      "publishedAt": 1798787427000,
       "source": "الجزيرة",
       "sourceType": "verified",
       "category": "politics",
