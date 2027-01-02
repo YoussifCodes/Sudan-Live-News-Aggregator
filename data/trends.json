@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798834412695,
+  "generatedAt": 1798853038334,
   "trends": [
     {
       "rank": 1,
@@ -8,22 +8,22 @@
     },
     {
       "rank": 2,
-      "query": "blue nile",
+      "query": "sudan war",
       "platform": "Sudan Live"
     },
     {
       "rank": 3,
-      "query": "dabanga voice",
+      "query": "blue nile",
       "platform": "Sudan Live"
     },
     {
       "rank": 4,
-      "query": "sudan ethiopia",
+      "query": "dabanga voice",
       "platform": "Sudan Live"
     },
     {
       "rank": 5,
-      "query": "sudan",
+      "query": "sudan ethiopia",
       "platform": "Sudan Live"
     }
   ]
